@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 760" width="1000" height="760" role="img" aria-label="남영역과 삼각지역에서 로얄파크컨벤션까지의 약도"><defs>
+  <filter id="grain" x="-10%" y="-10%" width="120%" height="120%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch"/>
+    <feColorMatrix type="saturate" values="0"/>
+  </filter>
+  <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+    <feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#5B5243" flood-opacity="0.16"/>
+  </filter>
+  <linearGradient id="parkWash" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#D8DFCD"/>
+    <stop offset="1" stop-color="#C6D0B8"/>
+  </linearGradient>
+  <linearGradient id="roadWash" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FCF8F0"/>
+    <stop offset="1" stop-color="#F5EFE4"/>
+  </linearGradient>
+  <g id="tree">
+    <path d="M0 13 L0 5" stroke="#8B8068" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="-5" cy="1" r="6" fill="#9DAD8B"/>
+    <circle cx="4" cy="-1" r="7" fill="#8FA07C"/>
+    <circle cx="0" cy="-7" r="5.5" fill="#A7B596"/>
+  </g>
+</defs>
+
+<rect width="1000" height="760" fill="#ECE5D7"/>
+
+<!-- city blocks -->
+<g fill="#E4DBCB">
+  <rect x="24" y="28" width="238" height="104" rx="10"/>
+  <rect x="24" y="150" width="156" height="118" rx="10"/>
+  <rect x="24" y="292" width="138" height="150" rx="10"/>
+  <rect x="24" y="626" width="196" height="104" rx="10"/>
+  <rect x="288" y="664" width="182" height="76" rx="10"/>
+  <rect x="742" y="704" width="226" height="42" rx="10"/>
+</g>
+<g fill="none" stroke="#D3C8B5" stroke-width="1.2" opacity="0.85">
+  <rect x="48" y="50" width="82" height="58" rx="4"/>
+  <rect x="146" y="50" width="92" height="58" rx="4"/>
+  <rect x="48" y="172" width="104" height="74" rx="4"/>
+  <rect x="48" y="316" width="88" height="102" rx="4"/>
+  <rect x="48" y="650" width="70" height="56" rx="4"/>
+  <rect x="134" y="650" width="62" height="56" rx="4"/>
+  <rect x="312" y="686" width="60" height="32" rx="4"/>
+  <rect x="390" y="686" width="56" height="32" rx="4"/>
+</g>
+
+<!-- war memorial park -->
+<path d="M548 700 L548 548 Q548 505 590 490 L760 440 Q850 414 942 426 L986 432 L986 676 Q986 700 962 700 Z" fill="url(#parkWash)"/>
+<path d="M548 700 L548 548 Q548 505 590 490 L760 440 Q850 414 942 426 L986 432 L986 676 Q986 700 962 700 Z" fill="none" stroke="#AAB99A" stroke-width="1.6" stroke-dasharray="6 8" opacity="0.9"/>
+
+<!-- park paths and lawns -->
+<path d="M565 676 C618 650 664 646 724 664 C786 682 842 676 900 654" fill="none" stroke="#EEF0E4" stroke-width="12" stroke-linecap="round" opacity="0.9"/>
+<path d="M610 494 C656 520 690 548 704 600 C716 644 700 670 680 694" fill="none" stroke="#EEF0E4" stroke-width="9" stroke-linecap="round" opacity="0.75"/>
+<ellipse cx="824" cy="604" rx="86" ry="42" fill="#DDE4D1" opacity="0.8"/>
+<ellipse cx="624" cy="612" rx="44" ry="26" fill="#DDE4D1" opacity="0.7"/>
+
+<g opacity="0.95">
+  <use href="#tree" x="586" y="518"/>
+  <use href="#tree" x="952" y="468"/>
+  <use href="#tree" x="932" y="548"/>
+  <use href="#tree" x="584" y="652"/>
+  <use href="#tree" x="744" y="674"/>
+  <use href="#tree" x="948" y="650"/>
+  <use href="#tree" x="776" y="490"/>
+</g>
+
+<!-- roads -->
+<path d="M386 -20 C412 214 430 476 450 780" fill="none" stroke="#D6CBB8" stroke-width="94"/>
+<path d="M386 -20 C412 214 430 476 450 780" fill="none" stroke="url(#roadWash)" stroke-width="76"/>
+<path d="M386 -20 C412 214 430 476 450 780" fill="none" stroke="#E8DFD0" stroke-width="2" stroke-dasharray="12 16" opacity="0.9"/>
+
+<path d="M402 526 C604 484 810 386 1022 334" fill="none" stroke="#D6CBB8" stroke-width="76"/>
+<path d="M402 526 C604 484 810 386 1022 334" fill="none" stroke="url(#roadWash)" stroke-width="60"/>
+<path d="M402 526 C604 484 810 386 1022 334" fill="none" stroke="#E8DFD0" stroke-width="2" stroke-dasharray="12 16" opacity="0.9"/>
+
+<!-- elevated road -->
+<path d="M-24 468 C142 487 348 502 608 508" fill="none" stroke="#B6A58C" stroke-width="48" opacity="0.92"/>
+<path d="M-24 468 C142 487 348 502 608 508" fill="none" stroke="#C9AB90" stroke-width="36"/>
+<path d="M-24 468 C142 487 348 502 608 508" fill="none" stroke="#F0E5D5" stroke-width="2" stroke-dasharray="10 14" opacity="0.85"/>
+<g fill="#AB9479" opacity="0.9">
+  <rect x="128" y="512" width="13" height="34" rx="4"/>
+  <rect x="322" y="521" width="13" height="34" rx="4"/>
+  <rect x="510" y="522" width="13" height="34" rx="4"/>
+</g>
+
+<!-- subway lines -->
+<path d="M348 -20 C368 180 396 406 426 624 C436 696 424 742 402 784" fill="none" stroke="#3D5A80" stroke-width="9" opacity="0.9"/>
+<path d="M268 784 C330 702 390 626 450 560 C516 488 574 382 604 244 C616 164 624 64 628 -20" fill="none" stroke="#6E9BB8" stroke-width="9" opacity="0.82"/>
+<path d="M-20 614 C166 600 330 576 450 560 C580 544 704 590 1020 606" fill="none" stroke="#8B6A4F" stroke-width="9" opacity="0.82"/>
+
+<!-- walking route -->
+<path d="M482 560 C524 550 562 544 600 544 C616 544 628 548 640 552" fill="none" stroke="#8C6E4C" stroke-width="4.5" stroke-dasharray="9 10" stroke-linecap="round"/>
+<path d="M630 544 L642 552 L630 560" fill="none" stroke="#8C6E4C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="548" y="528" text-anchor="middle" fill="#7A5E41" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="19" font-weight="bold" paint-order="stroke" stroke="#EDE7DA" stroke-width="6" stroke-linejoin="round">도보 3분</text>
+
+<!-- Namyeong station -->
+<g transform="translate(378 155)">
+  <circle r="19" fill="#FAF7EF" stroke="#3D5A80" stroke-width="4.5"/>
+  <text x="0" y="6" text-anchor="middle" fill="#3D5A80" font-family="Arial, sans-serif" font-size="18" font-weight="bold">1</text>
+</g>
+<text x="346" y="134" text-anchor="end" fill="#3F443B" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="30" font-weight="bold" paint-order="stroke" stroke="#EDE7DA" stroke-width="7" stroke-linejoin="round">남영역</text>
+<text x="346" y="160" text-anchor="end" fill="#6E6A5D" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="19" paint-order="stroke" stroke="#EDE7DA" stroke-width="5" stroke-linejoin="round">1번 출구</text>
+
+<!-- Samgakji station -->
+<g transform="translate(450 560)">
+  <circle r="29" fill="#FAF7EF" stroke="#3F453C" stroke-width="2.5"/>
+  <circle cx="-12" cy="0" r="13" fill="#6E9BB8"/>
+  <text x="-12" y="5" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="15" font-weight="bold">4</text>
+  <circle cx="12" cy="0" r="13" fill="#8B6A4F"/>
+  <text x="12" y="5" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="15" font-weight="bold">6</text>
+</g>
+<text x="450" y="623" text-anchor="middle" fill="#3F443B" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="32" font-weight="bold" paint-order="stroke" stroke="#EDE7DA" stroke-width="7" stroke-linejoin="round">삼각지역</text>
+<text x="450" y="649" text-anchor="middle" fill="#6E6A5D" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="20" paint-order="stroke" stroke="#EDE7DA" stroke-width="5" stroke-linejoin="round">12번 출구 · 도보 3분</text>
+
+<!-- war memorial -->
+<g filter="url(#softShadow)">
+  <rect x="800" y="504" width="136" height="82" rx="4" fill="#E8E0D1"/>
+  <path d="M792 504 L868 474 L944 504 Z" fill="#7B8375"/>
+  <rect x="812" y="516" width="112" height="8" rx="2" fill="#CFC6B5"/>
+  <g stroke="#F6F0E5" stroke-width="5">
+    <path d="M818 528 L818 578"/><path d="M832 528 L832 578"/><path d="M846 528 L846 578"/>
+    <path d="M860 528 L860 578"/><path d="M874 528 L874 578"/><path d="M888 528 L888 578"/>
+    <path d="M902 528 L902 578"/>
+  </g>
+  <rect x="808" y="582" width="120" height="9" rx="2" fill="#D8CFBE"/>
+</g>
+<text x="868" y="618" text-anchor="middle" fill="#4E5A4A" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="24" font-weight="bold" paint-order="stroke" stroke="#D8DFCD" stroke-width="7" stroke-linejoin="round">전쟁기념관</text>
+
+<!-- venue -->
+<g filter="url(#softShadow)">
+  <rect x="626" y="506" width="128" height="66" rx="3" fill="#F0E7D8"/>
+  <path d="M616 506 L690 476 L764 506 Z" fill="#66715D"/>
+  <rect x="638" y="518" width="30" height="20" rx="1" fill="#C3CFC0"/>
+  <rect x="676" y="518" width="30" height="20" rx="1" fill="#C3CFC0"/>
+  <rect x="714" y="518" width="26" height="20" rx="1" fill="#C3CFC0"/>
+  <rect x="674" y="548" width="30" height="24" rx="1" fill="#A98F6C"/>
+  <path d="M616 574 L764 574" stroke="#D9CEBB" stroke-width="8" stroke-linecap="round"/>
+</g>
+<g transform="translate(690 465)">
+  <path d="M0 -30 C-15 -30 -25 -19 -25 -4 C-25 15 0 38 0 38 C0 38 25 15 25 -4 C25 -19 15 -30 0 -30 Z" fill="#3F453C" filter="url(#softShadow)"/>
+  <path d="M-6 -3 C-6 -7 -11 -9 -13 -6 C-16 -2 -12 3 -5 9 C2 3 6 -2 3 -6 C1 -9 -4 -7 -4 -3 Z" fill="#E3C7A6"/>
+</g>
+<text x="690" y="622" text-anchor="middle" fill="#3F443B" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="27" font-weight="bold" paint-order="stroke" stroke="#D8DFCD" stroke-width="7" stroke-linejoin="round">로얄파크컨벤션</text>
+<text x="690" y="646" text-anchor="middle" fill="#6E6A5D" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="17.5" paint-order="stroke" stroke="#D8DFCD" stroke-width="5" stroke-linejoin="round">이태원로 29 · 전쟁기념관 내</text>
+
+<!-- road labels -->
+<text x="420" y="300" fill="#736D5F" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="24" letter-spacing="5" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="6" stroke-linejoin="round" transform="rotate(84 420 300)">한강대로</text>
+<text x="824" y="394" fill="#736D5F" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="24" letter-spacing="5" text-anchor="middle" paint-order="stroke" stroke="#F6F0E4" stroke-width="6" stroke-linejoin="round" transform="rotate(-18 824 394)">이태원로</text>
+<text x="148" y="452" fill="#7A6654" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="19" letter-spacing="2" text-anchor="middle" paint-order="stroke" stroke="#E9DFCF" stroke-width="5" stroke-linejoin="round" transform="rotate(3 148 452)">삼각지고가도로</text>
+
+<!-- line badges -->
+<g transform="translate(66 596)">
+  <circle r="13" fill="#8B6A4F"/>
+  <text x="0" y="5" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="14" font-weight="bold">6</text>
+</g>
+<g transform="translate(302 734)">
+  <circle r="13" fill="#6E9BB8"/>
+  <text x="0" y="5" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="14" font-weight="bold">4</text>
+</g>
+
+<!-- compass -->
+<g transform="translate(62 62)">
+  <circle r="26" fill="#FAF7EF" stroke="#D2C7B4" stroke-width="1.5"/>
+  <path d="M0 -15 L7 9 L0 4 L-7 9 Z" fill="#3F453C"/>
+  <text x="0" y="-34" text-anchor="middle" fill="#3F453C" font-family="Georgia, serif" font-size="15">N</text>
+</g>
+
+<!-- scale and note -->
+<g transform="translate(748 722)">
+  <line x1="0" y1="0" x2="112" y2="0" stroke="#3F453C" stroke-width="2.5"/>
+  <line x1="0" y1="-5" x2="0" y2="5" stroke="#3F453C" stroke-width="2"/>
+  <line x1="112" y1="-5" x2="112" y2="5" stroke="#3F453C" stroke-width="2"/>
+  <text x="56" y="-11" text-anchor="middle" fill="#6B6658" font-family="Arial, sans-serif" font-size="11">100m</text>
+</g>
+<text x="986" y="748" text-anchor="end" fill="#7B7466" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="10.5" opacity="0.8">약도 · 실제 지도와 다를 수 있습니다</text>
+
+<rect width="1000" height="760" filter="url(#grain)" opacity="0.045" style="mix-blend-mode:multiply"/>
+</svg>

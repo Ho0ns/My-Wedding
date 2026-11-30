@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>OG card</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Gowun+Batang:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; width: 100%; height: 100%; }
+  body {
+    width: 1200px; height: 630px; overflow: hidden;
+    background: #2f352d;
+    font-family: "Gowun Batang", "Batang", "바탕", serif;
+    color: #f7f1e6;
+  }
+  .bg {
+    position: absolute; inset: 0;
+    background-image: url("../assets/img/hero-wide.svg");
+    background-size: cover; background-position: center 45%;
+    transform: scale(1.02);
+  }
+  .shade {
+    position: absolute; inset: 0;
+    background:
+      linear-gradient(180deg, rgba(28,31,25,.18) 0%, rgba(28,31,25,.08) 34%, rgba(28,31,25,.72) 100%),
+      linear-gradient(90deg, rgba(28,31,25,.28), rgba(28,31,25,0) 40%, rgba(28,31,25,.12));
+  }
+  .frame {
+    position: absolute; inset: 32px;
+    border: 1px solid rgba(247,241,230,.38);
+  }
+  .content {
+    position: absolute; left: 88px; right: 88px; bottom: 68px;
+    display: flex; align-items: flex-end; justify-content: space-between; gap: 40px;
+  }
+  .eyebrow {
+    position: absolute; left: 90px; top: 66px;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 19px; letter-spacing: .38em; text-transform: uppercase;
+    color: rgba(247,241,230,.88);
+  }
+  .monogram {
+    position: absolute; right: 92px; top: 58px;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 28px; letter-spacing: .12em; color: rgba(247,241,230,.9);
+  }
+  h1 {
+    margin: 0 0 18px;
+    font-size: 92px; line-height: 1.05; font-weight: 400;
+    letter-spacing: .015em;
+    text-shadow: 0 2px 24px rgba(20,22,18,.25);
+  }
+  h1 .amp {
+    display: inline-block; margin: 0 20px 8px;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 64px; font-style: italic; color: #ddc9a8;
+  }
+  .date {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 25px; letter-spacing: .18em; color: #f1e5d2;
+  }
+  .venue {
+    margin-top: 8px;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 18px; letter-spacing: .2em; color: rgba(247,241,230,.76);
+  }
+  .right { text-align: right; padding-bottom: 8px; }
+  .right .kicker { font-size: 15px; letter-spacing: .32em; color: #d9c5a4; margin-bottom: 12px; }
+  .right .time { font-family: "Cormorant Garamond", Georgia, serif; font-size: 30px; letter-spacing: .08em; }
+  .right .kr { margin-top: 9px; font-size: 15px; color: rgba(247,241,230,.8); letter-spacing: .04em; }
+  .botanical {
+    position: absolute; left: 36px; bottom: -30px; width: 250px; opacity: .55;
+  }
+</style>
+</head>
+<body>
+  <div class="bg"></div>
+  <div class="shade"></div>
+  <div class="frame"></div>
+  <div class="eyebrow">Wedding Invitation</div>
+  <div class="monogram">S &amp; G</div>
+  <div class="content">
+    <div>
+      <div class="date">2027. 05. 09 &nbsp; SUNDAY &nbsp; 12:50</div>
+      <h1>상훈 <span class="amp">&amp;</span> 가연</h1>
+      <div class="venue">ROYAL PARK CONVENTION · SEOUL</div>
+    </div>
+    <div class="right">
+      <div class="kicker">THE BEGINNING OF US</div>
+      <div class="time">05 / 09 / 2027</div>
+      <div class="kr">서울 용산구 이태원로 29</div>
+    </div>
+  </div>
+</body>
+</html>
