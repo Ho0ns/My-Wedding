@@ -634,7 +634,7 @@ button {
 .hero__handwriting path {
   fill: none;
   stroke: currentColor;
-  stroke-width: 3;
+  stroke-width: 3.5;
   stroke-linecap: round;
   stroke-linejoin: round;
   vector-effect: non-scaling-stroke;
@@ -839,7 +839,7 @@ button {
 .person {
   display: grid;
   grid-template-columns: auto minmax(0, 1fr);
-  align-items: center;
+  align-items: stretch;
   gap: 18px;
   min-width: 0;
   padding: 18px 8px;
@@ -852,6 +852,7 @@ button {
 }
 
 .person__body {
+  align-self: start;
   min-width: 0;
 }
 
@@ -872,8 +873,11 @@ button {
 }
 
 .person__photo {
+  display: flex;
+  flex-direction: column;
+  align-self: stretch;
   width: clamp(120px, 18vw, 164px);
-  margin: 0 auto 18px;
+  margin: 7px 0 0;
   padding: 8px 8px 24px;
   background: #fffdf8;
   border-radius: 4px;
@@ -888,8 +892,10 @@ button {
 
 .person__photo img {
   display: block;
+  flex: 1 1 0;
   width: 100%;
-  aspect-ratio: 1 / 1;
+  height: 0;
+  min-height: 0;
   object-fit: cover;
   border-radius: 2px;
   transition: transform 0.7s var(--ease);
