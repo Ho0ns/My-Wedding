@@ -389,12 +389,14 @@ button {
   right: 16px;
   z-index: 1200;
   display: inline-flex;
+  width: 44px;
   height: 44px;
   align-items: center;
-  gap: 8px;
-  padding: 0 13px;
+  justify-content: center;
+  gap: 0;
+  padding: 0;
   border: 1px solid rgba(255, 253, 248, 0.28);
-  border-radius: 999px;
+  border-radius: 50%;
   background: rgba(58, 47, 54, 0.42);
   color: var(--white);
   box-shadow: 0 6px 20px rgba(20, 22, 18, 0.08);
@@ -2588,8 +2590,9 @@ button {
   .bgm-toggle {
     top: calc(var(--safe-top) + 10px);
     right: 12px;
+    width: 42px;
     height: 42px;
-    padding: 0 11px;
+    padding: 0;
   }
 
   .invitation-quote {
