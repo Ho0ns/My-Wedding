@@ -590,6 +590,50 @@ button {
   animation: heroUp 1s var(--ease) 0.1s both;
 }
 
+.hero__handwriting {
+  margin-bottom: 18px;
+  color: var(--gold-light);
+  font-family: "Dancing Script", "Brush Script MT", cursive;
+  font-size: clamp(18px, 4.2vw, 40px);
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  width: 0;
+  border-right: 2px solid var(--gold-light);
+  animation: handwriting 3.2s steps(17, end) forwards, caret 0.7s step-end infinite, hideCaret 0s linear 3.2s forwards;
+  text-shadow: 0 2px 18px rgba(20, 22, 18, 0.22);
+}
+
+@keyframes handwriting {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+@keyframes caret {
+  50% {
+    border-color: transparent;
+  }
+}
+
+@keyframes hideCaret {
+  to {
+    border-right-color: transparent;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero__handwriting {
+    width: 100%;
+    border-right: 0;
+    animation: none;
+  }
+}
+
 .hero__names {
   display: flex;
   align-items: center;
