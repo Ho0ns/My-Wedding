@@ -407,16 +407,23 @@
 
       var blob = new Blob([lines.join("\r\n")], { type: "text/calendar;charset=utf-8" });
       var url = URL.createObjectURL(blob);
-      var link = document.createElement("a");
-      link.href = url;
-      link.download = "wedding-invitation.ics";
-      document.body.appendChild(link);
-      link.click();
-      link.remove();
+
+      if (isMobile()) {
+        var opened = window.open(url, "_blank");
+        if (!opened) window.location.href = url;
+      } else {
+        var link = document.createElement("a");
+        link.href = url;
+        link.download = "wedding-invitation.ics";
+        document.body.appendChild(link);
+        link.click();
+        link.remove();
+      }
+
       window.setTimeout(function () {
         URL.revokeObjectURL(url);
-      }, 5000);
-      toast("캘린더 파일을 저장했어요.");
+      }, 30000);
+      toast("캘린더에 추가 화면을 열었어요.");
     });
   });
 
@@ -428,6 +435,7 @@
   var lightboxIndex = 0;
   var lastFocused = null;
   var closeTimer = null;
+  var lightboxAnimating = false;
 
   function allGalleryButtons() {
     var grid = $("#galleryGrid");
@@ -576,10 +584,47 @@
     });
   }
 
+  function animateLightbox(direction, newIndex) {
+    if (lightboxAnimating) return;
+    lightboxAnimating = true;
+    var image = $("#lightboxImage");
+    if (!image) {
+      lightboxIndex = newIndex;
+      renderLightbox();
+      lightboxAnimating = false;
+      return;
+    }
+
+    var outX = direction > 0 ? "-110%" : "110%";
+    var inX = direction > 0 ? "110%" : "-110%";
+
+    image.style.transition = "none";
+    image.style.transform = "translateX(0)";
+    void image.offsetWidth;
+    image.style.transition = "transform 0.26s ease, opacity 0.26s ease";
+    image.style.transform = "translateX(" + outX + ")";
+    image.style.opacity = "0";
+
+    window.setTimeout(function () {
+      lightboxIndex = newIndex;
+      renderLightbox();
+      image.style.transition = "none";
+      image.style.transform = "translateX(" + inX + ")";
+      image.style.opacity = "0";
+      void image.offsetWidth;
+      image.style.transition = "transform 0.3s ease, opacity 0.3s ease";
+      image.style.transform = "translateX(0)";
+      image.style.opacity = "1";
+      window.setTimeout(function () {
+        lightboxAnimating = false;
+      }, 320);
+    }, 270);
+  }
+
   function stepLightbox(direction) {
-    if (lightboxItems.length <= 1) return;
-    lightboxIndex = (lightboxIndex + direction + lightboxItems.length) % lightboxItems.length;
-    renderLightbox();
+    if (lightboxItems.length <= 1 || lightboxAnimating) return;
+    var newIndex = (lightboxIndex + direction + lightboxItems.length) % lightboxItems.length;
+    animateLightbox(direction, newIndex);
   }
 
   function closeLightbox() {
@@ -647,28 +692,48 @@
     var touchY = 0;
 
     if (figure) {
-      figure.addEventListener(
-        "touchstart",
-        function (event) {
-          if (event.touches.length !== 1) return;
-          touchX = event.touches[0].clientX;
-          touchY = event.touches[0].clientY;
-        },
-        { passive: true }
-      );
+      var image = $("#lightboxImage");
+      var dragStartX = 0;
+      var dragX = 0;
+      var isDragging = false;
 
-      figure.addEventListener(
-        "touchend",
-        function (event) {
-          if (!event.changedTouches.length) return;
-          var dx = event.changedTouches[0].clientX - touchX;
-          var dy = event.changedTouches[0].clientY - touchY;
-          if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.35) {
-            stepLightbox(dx > 0 ? -1 : 1);
-          }
-        },
-        { passive: true }
-      );
+      function dragStart(event) {
+        if (lightboxAnimating || box.hidden) return;
+        isDragging = true;
+        dragStartX = event.clientX;
+        dragX = 0;
+        if (image) {
+          image.style.transition = "none";
+          image.style.transform = "translateX(0)";
+          image.style.opacity = "1";
+        }
+        try {
+          figure.setPointerCapture(event.pointerId);
+        } catch (error) {}
+      }
+
+      function dragMove(event) {
+        if (!isDragging) return;
+        dragX = event.clientX - dragStartX;
+        if (image) image.style.transform = "translateX(" + dragX + "px)";
+      }
+
+      function dragEnd() {
+        if (!isDragging) return;
+        isDragging = false;
+        if (Math.abs(dragX) > 60) {
+          stepLightbox(dragX < 0 ? 1 : -1);
+        } else if (image) {
+          image.style.transition = "transform 0.24s ease";
+          image.style.transform = "translateX(0)";
+        }
+        dragX = 0;
+      }
+
+      figure.addEventListener("pointerdown", dragStart);
+      figure.addEventListener("pointermove", dragMove);
+      figure.addEventListener("pointerup", dragEnd);
+      figure.addEventListener("pointercancel", dragEnd);
     }
   });
 

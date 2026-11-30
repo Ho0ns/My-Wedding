@@ -821,7 +821,7 @@ button {
   overflow: hidden;
   padding: 0;
   border: 0;
-  border-radius: 20px;
+  border-radius: 12px;
   background: var(--bg-3);
   box-shadow: 4px 5px 12px rgba(31, 34, 27, 0.13);
   cursor: zoom-in;
@@ -2039,6 +2039,7 @@ button {
 .lightbox__figure {
   position: relative;
   z-index: 1;
+  touch-action: none;
   display: flex;
   max-width: min(92vw, 1000px);
   max-height: calc(100svh - 130px);
