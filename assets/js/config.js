@@ -25,7 +25,7 @@ window.WEDDING_CONFIG = {
       englishName: "SANGHOON",
       phone: "010-3234-2969", // 실제 번호로 바꿔주세요.
       parents: "한승완 · 임수현의 아들",
-      photo: "assets/img/groom.svg",
+      photo: "assets/img/SH.jpg",
       intro: "요리 담당 신랑입니다.\n설거지는 협상 중입니다.",
       father: { name: "한승완", phone: "010-3222-2969" },
       mother: { name: "임수현", phone: "010-xxxx-xxxx" },
@@ -37,7 +37,7 @@ window.WEDDING_CONFIG = {
       englishName: "GAYEUN",
       phone: "010-8477-9102", // 실제 번호로 바꿔주세요.
       parents: "임상진 · 박미희의 딸",
-      photo: "assets/img/bride.svg",
+      photo: "assets/img/GY.jpg",
       intro: "맛집 검색 담당 신부입니다.\n먹는 것만큼은 진심입니다.",
       father: { name: "임상진", phone: "010-xxxx-xxxx" },
       mother: { name: "박미희", phone: "010-xxxx-xxxx" },
