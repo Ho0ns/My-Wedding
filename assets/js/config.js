@@ -22,18 +22,18 @@ window.WEDDING_CONFIG = {
       role: "신랑",
       name: "상훈",
       fullName: "한상훈",
-      englishName: "SANGHUN",
-      phone: "010-xxxx-xxxx", // 실제 번호로 바꿔주세요.
+      englishName: "SANGHOON",
+      phone: "010-3234-2969", // 실제 번호로 바꿔주세요.
       parents: "한승완 · 임수현의 아들",
-      father: { name: "한승완", phone: "010-xxxx-xxxx" },
+      father: { name: "한승완", phone: "010-3222-2969" },
       mother: { name: "임수현", phone: "010-xxxx-xxxx" },
     },
     bride: {
       role: "신부",
       name: "가연",
       fullName: "임가연",
-      englishName: "GAYEON",
-      phone: "010-xxxx-xxxx", // 실제 번호로 바꿔주세요.
+      englishName: "GAYEUN",
+      phone: "010-8477-9102", // 실제 번호로 바꿔주세요.
       parents: "임상진 · 박미희의 딸",
       father: { name: "임상진", phone: "010-xxxx-xxxx" },
       mother: { name: "박미희", phone: "010-xxxx-xxxx" },
@@ -68,9 +68,9 @@ window.WEDDING_CONFIG = {
   },
 
   hero: {
-    image: "assets/img/hero.svg",
-    wideImage: "assets/img/hero-wide.svg",
-    alt: "따뜻한 빛과 봄꽃으로 채운 결혼식 초대 이미지",
+    image: "assets/img/main.jpeg",
+    wideImage: "assets/img/main.jpeg",
+    alt: "상훈과 가연의 결혼식 초대 이미지",
     eyebrow: "WEDDING INVITATION",
     tagline: "THE BEGINNING OF US",
   },
