@@ -1199,10 +1199,12 @@ button {
 
 .calendar-card {
   padding: clamp(20px, 3.2vw, 32px);
-  border: 1px solid rgba(52, 55, 47, 0.1);
-  border-radius: 20px;
-  background: var(--paper);
-  box-shadow: var(--shadow);
+  border: 1px solid rgba(58, 47, 54, 0.1);
+  border-radius: 24px;
+  background: rgba(255, 250, 252, 0.86);
+  box-shadow: 0 20px 52px rgba(58, 47, 54, 0.1);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
 }
 
 .calendar-card__head {
@@ -1214,8 +1216,9 @@ button {
   border-bottom: 1px solid var(--line);
   color: var(--gold-dark);
   font-family: var(--latin);
-  font-size: 10px;
-  letter-spacing: 0.2em;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.22em;
   line-height: 1.4;
 }
 
@@ -1228,8 +1231,8 @@ button {
 .mini-calendar {
   display: grid;
   grid-template-columns: repeat(7, minmax(0, 1fr));
-  gap: 3px;
-  margin-top: 14px;
+  gap: 4px;
+  margin-top: 18px;
   font-family: var(--sans);
   text-align: center;
 }
@@ -1246,11 +1249,11 @@ button {
 .cal-day {
   position: relative;
   display: grid;
-  height: clamp(29px, 4.6vw, 36px);
+  height: clamp(32px, 4.9vw, 40px);
   place-items: center;
   border-radius: 50%;
   color: var(--ink-2);
-  font-size: 11.5px;
+  font-size: 12.5px;
   font-variant-numeric: tabular-nums;
   line-height: 1;
 }
@@ -1260,26 +1263,27 @@ button {
 }
 
 .cal-day--sun {
-  color: #ad7868;
+  color: #c97b96;
 }
 
 .cal-day--sat {
-  color: #71858f;
+  color: #7b8fa3;
 }
 
 .cal-day--wedding {
-  color: #593d35;
+  color: #fff;
   font-weight: 700;
+  text-shadow: 0 1px 2px rgba(58, 47, 54, 0.25);
 }
 
 .cal-day__heart {
   position: absolute;
   top: 50%;
   left: 50%;
-  width: clamp(26px, 2.9vw, 34px);
+  width: clamp(30px, 3.4vw, 40px);
   height: auto;
-  fill: #d9ab9e;
-  filter: drop-shadow(0 3px 6px rgba(122, 74, 62, 0.16));
+  fill: var(--rose);
+  filter: drop-shadow(0 4px 8px rgba(227, 138, 170, 0.28));
   transform: translate(-50%, -50%);
 }
 
