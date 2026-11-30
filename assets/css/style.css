@@ -1381,7 +1381,7 @@ button {
   justify-content: center;
   gap: 6px;
   padding: 7px 6px;
-  border: 1px solid var(--line);
+  border: 1px solid transparent;
   border-radius: 12px;
   background: transparent;
   color: var(--ink);
@@ -1394,7 +1394,7 @@ button {
 }
 
 .map-btn:hover {
-  border-color: var(--line-strong);
+  border-color: transparent;
   background: transparent;
 }
 
