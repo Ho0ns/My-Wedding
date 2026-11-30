@@ -821,7 +821,7 @@ button {
   overflow: hidden;
   padding: 0;
   border: 0;
-  border-radius: 5px;
+  border-radius: 20px;
   background: var(--bg-3);
   box-shadow: 4px 5px 12px rgba(31, 34, 27, 0.13);
   cursor: zoom-in;
