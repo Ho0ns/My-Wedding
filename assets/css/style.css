@@ -1188,10 +1188,11 @@ button {
   box-shadow: var(--shadow);
 }
 
-.map-wrap img {
-  width: 100%;
-  height: auto;
+.map-wrap iframe {
   display: block;
+  width: 100%;
+  height: clamp(280px, 42vw, 420px);
+  border: 0;
 }
 
 .map-chip {
