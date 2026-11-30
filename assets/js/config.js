@@ -38,7 +38,7 @@ window.WEDDING_CONFIG = {
       phone: "010-8477-9102", // 실제 번호로 바꿔주세요.
       parents: "임상진 · 박미희의 딸",
       photo: "assets/img/GY.jpg",
-      intro: "좋아하는 것에는 진심인 사람\n함께하고 싶은 것도, 보여주고 싶은 것도 많은 저에게 평생을 함께할 짝꿍이 생겼어요. 저희의 시작에 함께해 주세요!",
+      intro: "좋아하는 것에는 진심인 사람\n함께하고 싶은 것도, 보여주고 싶은 것도 많은 저에게 평생을 함께할 짝꿍이 생겼어요.\n저희의 시작에 함께해 주세요!",
       father: { name: "임상진", phone: "010-xxxx-xxxx" },
       mother: { name: "박미희", phone: "010-xxxx-xxxx" },
     },
