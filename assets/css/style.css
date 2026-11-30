@@ -846,6 +846,7 @@ button {
 
 .person--bride {
   grid-template-columns: minmax(0, 1fr) auto;
+  text-align: right;
 }
 
 .person__body {
