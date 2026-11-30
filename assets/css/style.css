@@ -4,21 +4,21 @@
    ============================================================ */
 
 :root {
-  --bg: #f5f0e7;
-  --bg-2: #ece4d7;
-  --bg-3: #e2d7c6;
-  --paper: #fbf7f0;
-  --ink: #34372f;
-  --ink-2: #62645a;
-  --ink-3: #8b897d;
-  --line: rgba(52, 55, 47, 0.14);
-  --line-strong: rgba(52, 55, 47, 0.28);
-  --gold: #a0875f;
-  --gold-dark: #7a6444;
-  --gold-light: #d8c5a5;
-  --sage: #7d8873;
-  --sage-dark: #4e5648;
-  --rose: #b17f70;
+  --bg: #fdf4f7;
+  --bg-2: #f8e8ee;
+  --bg-3: #f0d8e2;
+  --paper: #fffafc;
+  --ink: #3a2f36;
+  --ink-2: #6a5560;
+  --ink-3: #9a8690;
+  --line: rgba(58, 47, 54, 0.12);
+  --line-strong: rgba(58, 47, 54, 0.24);
+  --gold: #c97b96;
+  --gold-dark: #a65f7a;
+  --gold-light: #f2c9d8;
+  --sage: #a8b49f;
+  --sage-dark: #6f7e68;
+  --rose: #e38aaa;
   --kakao: #fee500;
   --kakao-ink: #191600;
   --white: #fffdf8;
@@ -492,12 +492,47 @@ button {
   background:
     linear-gradient(
       180deg,
-      rgba(30, 34, 27, 0.34) 0%,
-      rgba(30, 34, 27, 0.04) 27%,
-      rgba(30, 34, 27, 0.08) 52%,
-      rgba(30, 34, 27, 0.68) 100%
+      rgba(253, 244, 247, 0.2) 0%,
+      rgba(253, 244, 247, 0) 24%,
+      rgba(40, 28, 34, 0.48) 100%
     ),
-    radial-gradient(90% 65% at 50% 98%, rgba(24, 27, 21, 0.32), transparent 70%);
+    radial-gradient(90% 65% at 50% 98%, rgba(36, 24, 30, 0.32), transparent 70%);
+}
+
+.hero__petals {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.hero__petals .petal {
+  position: absolute;
+  top: -12%;
+  left: var(--left, 50%);
+  width: var(--size, 14px);
+  height: var(--size, 14px);
+  opacity: 0;
+  background: radial-gradient(circle at 30% 30%, rgba(255, 245, 248, 0.95), rgba(236, 160, 182, 0.72) 55%, rgba(214, 126, 156, 0.35));
+  border-radius: 0 100% 0 100%;
+  filter: blur(0.2px);
+  animation: cherryFall var(--duration, 9s) linear var(--delay, 0s) infinite;
+  will-change: transform, opacity;
+}
+
+@keyframes cherryFall {
+  0% {
+    transform: translate3d(0, -12vh, 0) rotate(0deg);
+    opacity: 0;
+  }
+  8% {
+    opacity: var(--opacity, 0.82);
+  }
+  100% {
+    transform: translate3d(var(--drift, 40px), 112vh, 0) rotate(540deg);
+    opacity: 0;
+  }
 }
 
 .hero__top {
@@ -521,7 +556,7 @@ button {
 
 .hero__content {
   position: relative;
-  z-index: 1;
+  z-index: 2;
   width: 100%;
   max-width: 960px;
   margin-inline: auto;
@@ -1867,7 +1902,7 @@ button {
   overflow: hidden;
   padding-top: clamp(76px, 11vw, 116px);
   padding-bottom: clamp(60px, 8vw, 84px);
-  background: #2f352d;
+  background: #3a2f36;
   color: var(--paper);
 }
 
@@ -1879,7 +1914,7 @@ button {
   width: 760px;
   height: 760px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(216, 197, 165, 0.11), transparent 68%);
+  background: radial-gradient(circle, rgba(240, 201, 216, 0.13), transparent 68%);
   transform: translateX(-50%);
   pointer-events: none;
 }
@@ -1975,7 +2010,7 @@ button {
 .footer {
   padding: 34px 24px calc(28px + var(--safe-bottom));
   border-top: 1px solid rgba(247, 241, 230, 0.13);
-  background: #2f352d;
+  background: #3a2f36;
   color: rgba(247, 241, 230, 0.55);
   font-family: var(--sans);
   font-size: 10px;

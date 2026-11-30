@@ -189,6 +189,33 @@
     if (wide && get("hero.wideImage")) wide.setAttribute("srcset", get("hero.wideImage"));
   });
 
+  safe("cherry blossoms", function () {
+    var holder = $("#heroPetals");
+    if (!holder) return;
+    if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+    var count = window.innerWidth < 768 ? 14 : 22;
+    var fragment = document.createDocumentFragment();
+    for (var i = 0; i < count; i += 1) {
+      var petal = document.createElement("span");
+      petal.className = "petal";
+      var size = 9 + Math.random() * 10;
+      var left = Math.random() * 100;
+      var delay = Math.random() * 8;
+      var duration = 7 + Math.random() * 6;
+      var drift = (Math.random() * 70 - 15).toFixed(1);
+      var opacity = (0.55 + Math.random() * 0.3).toFixed(2);
+      petal.style.setProperty("--left", left.toFixed(1) + "%");
+      petal.style.setProperty("--size", size.toFixed(1) + "px");
+      petal.style.setProperty("--delay", delay.toFixed(2) + "s");
+      petal.style.setProperty("--duration", duration.toFixed(2) + "s");
+      petal.style.setProperty("--drift", drift + "px");
+      petal.style.setProperty("--opacity", opacity);
+      fragment.appendChild(petal);
+    }
+    holder.appendChild(fragment);
+  });
+
   /* ---------- phones ---------- */
 
   safe("contacts", function () {

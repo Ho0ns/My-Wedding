@@ -14,7 +14,7 @@ window.WEDDING_CONFIG = {
     title: "상훈 ♥ 가연의 결혼식에 초대합니다",
     description: "2027년 5월 9일 일요일 오후 12시 50분 · 로얄파크컨벤션",
     ogImage: "assets/img/og-cover.png",
-    themeColor: "#F4EDE2",
+    themeColor: "#FDF4F7",
   },
 
   couple: {
