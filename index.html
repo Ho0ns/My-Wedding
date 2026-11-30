@@ -276,7 +276,8 @@
               <p class="person__parents" data-bind="couple.bride.parents">임상진 · 박미희의 딸</p>
               <h3 class="person__name"><span data-bind="couple.bride.fullName">임가연</span></h3>
               <p class="person__intro" data-bind="couple.bride.intro">좋아하는 것에는 진심인 사람
-함께하고 싶은 것도, 보여주고 싶은 것도 많은 저에게 평생을 함께할 짝꿍이 생겼어요.
+함께하고 싶은 것도, 보여주고 싶은 것도 많은 저에게 
+평생을 함께할 짝꿍이 생겼어요.
 저희의 시작에 함께해 주세요!</p>
             </div>
             <div class="person__photo">
@@ -353,13 +354,19 @@
 
         <div class="location reveal">
           <div class="map-wrap">
-            <iframe
-              src="https://www.google.com/maps?q=37.5369663,126.9754187&output=embed"
-              title="로얄파크컨벤션 구글 지도"
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade"
-              allowfullscreen>
-            </iframe>
+            <!-- 카카오맵 - 지도퍼가기 -->
+            <div id="daumRoughmapContainer1796057213673" class="root_daum_roughmap root_daum_roughmap_landing" style="width: 100%; height: clamp(280px, 42vw, 420px);"></div>
+
+            <script charset="UTF-8" class="daum_roughmap_loader_script" src="https://t1.kakaocdn.net/kakaomapweb/roughmap/loader/prod/roughmapLoader.js"></script>
+
+            <script charset="UTF-8">
+              new daum.roughmap.Lander({
+                "timestamp": "1796057213673",
+                "key": "5wss7jro3qi",
+                "mapWidth": "640",
+                "mapHeight": "360"
+              }).render();
+            </script>
           </div>
 
           <div class="location__info">
