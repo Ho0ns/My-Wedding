@@ -189,6 +189,25 @@
     if (wide && get("hero.wideImage")) wide.setAttribute("srcset", get("hero.wideImage"));
   });
 
+  safe("handwriting", function () {
+    var holder = $("#heroHandwriting");
+    if (!holder) return;
+    var text = "Our\nWedding Day!";
+    var delay = 0;
+    holder.innerHTML = text
+      .split("")
+      .map(function (char) {
+        if (char === "\n") return "<br>";
+        if (char === " ") {
+          return '<span class="space" aria-hidden="true">&nbsp;</span>';
+        }
+        var span = '<span style="animation-delay:' + delay.toFixed(2) + 's">' + char + "</span>";
+        delay += 0.075;
+        return span;
+      })
+      .join("");
+  });
+
   safe("cherry blossoms", function () {
     var holder = $("#heroPetals");
     if (!holder) return;

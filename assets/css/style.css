@@ -594,45 +594,54 @@ button {
 }
 
 .hero__handwriting {
-  margin-bottom: 18px;
+  margin-top: clamp(52px, 11vh, 110px);
   color: var(--gold-light);
   font-family: "Dancing Script", "Brush Script MT", cursive;
-  font-size: clamp(18px, 4.2vw, 40px);
+  font-size: clamp(28px, 7vw, 58px);
   font-weight: 600;
-  line-height: 1.2;
-  white-space: nowrap;
-  overflow: hidden;
-  width: 0;
-  border-right: 2px solid var(--gold-light);
-  animation: handwriting 3.2s steps(17, end) forwards, caret 0.7s step-end infinite, hideCaret 0s linear 3.2s forwards;
+  line-height: 1.05;
+  text-align: center;
   text-shadow: 0 2px 18px rgba(20, 22, 18, 0.22);
+  animation: handwritingAlive 3.2s ease-in-out 1.4s infinite;
 }
 
-@keyframes handwriting {
-  from {
-    width: 0;
-  }
+.hero__handwriting span {
+  display: inline-block;
+  opacity: 0;
+  transform: translate3d(0, 0.45em, 0) rotate(-8deg) scale(0.82);
+  animation: letterIn 0.55s cubic-bezier(0.22, 0.8, 0.2, 1) forwards;
+  will-change: transform, opacity;
+}
+
+.hero__handwriting span.space {
+  width: 0.28em;
+}
+
+@keyframes letterIn {
   to {
-    width: 100%;
+    opacity: 1;
+    transform: translate3d(0, 0, 0) rotate(0deg) scale(1);
   }
 }
 
-@keyframes caret {
+@keyframes handwritingAlive {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
   50% {
-    border-color: transparent;
-  }
-}
-
-@keyframes hideCaret {
-  to {
-    border-right-color: transparent;
+    transform: translate3d(0, -3px, 0) rotate(0.8deg);
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .hero__handwriting {
-    width: 100%;
-    border-right: 0;
+    animation: none;
+  }
+
+  .hero__handwriting span {
+    opacity: 1;
+    transform: none;
     animation: none;
   }
 }
