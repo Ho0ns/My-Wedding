@@ -196,7 +196,7 @@ window.WEDDING_CONFIG = {
     // (유튜브 영상에서 음원만 추출하는 것은 저작권상 할 수 없어요.)
     src: "assets/audio/bgm.mp3",
     // bgm.mp3가 아직 없을 때 대신 재생되는 데모 음원입니다.
-    fallbackSrc: "assets/audio/bgm-placeholder.wav",
+    fallbackSrc: "",
     volume: 0.34,
     fadeMs: 1500,
     label: "BGM",
