@@ -26,7 +26,7 @@ window.WEDDING_CONFIG = {
       phone: "010-3234-2969", // 실제 번호로 바꿔주세요.
       parents: "한승완 · 임수현의 아들",
       photo: "assets/img/SH.jpg",
-      intro: "요리 담당 신랑입니다.\n설거지는 협상 중입니다.",
+      intro: "말보다는 행동으로 마음을 전하는 사람!\n혼자서도 잘 지내는 줄 알았는데, 둘이 보내는 하루가 훨씬 좋더라고요.\n앞으로도 옆에서 함께 웃으며 차곡차곡 잘 살아보겠습니다.",
       father: { name: "한승완", phone: "010-3222-2969" },
       mother: { name: "임수현", phone: "010-xxxx-xxxx" },
     },
@@ -38,7 +38,7 @@ window.WEDDING_CONFIG = {
       phone: "010-8477-9102", // 실제 번호로 바꿔주세요.
       parents: "임상진 · 박미희의 딸",
       photo: "assets/img/GY.jpg",
-      intro: "맛집 검색 담당 신부입니다.\n먹는 것만큼은 진심입니다.",
+      intro: "좋아하는 것에는 진심인 사람\n함께하고 싶은 것도, 보여주고 싶은 것도 많은 저에게 평생을 함께할 짝꿍이 생겼어요. 저희의 시작에 함께해 주세요!",
       father: { name: "임상진", phone: "010-xxxx-xxxx" },
       mother: { name: "박미희", phone: "010-xxxx-xxxx" },
     },

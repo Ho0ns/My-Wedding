@@ -818,6 +818,7 @@
     function updateUI() {
       var playing = on && !audio.paused;
       button.classList.toggle("is-paused", !playing);
+      button.classList.toggle("is-playing", playing);
       button.setAttribute("aria-pressed", playing ? "true" : "false");
       button.setAttribute("aria-label", playing ? "배경음악 끄기" : "배경음악 켜기");
     }

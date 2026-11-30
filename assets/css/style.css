@@ -392,7 +392,7 @@ button {
   padding: 0 13px;
   border: 1px solid rgba(255, 253, 248, 0.28);
   border-radius: 999px;
-  background: rgba(37, 41, 33, 0.38);
+  background: rgba(58, 47, 54, 0.42);
   color: var(--white);
   box-shadow: 0 6px 20px rgba(20, 22, 18, 0.08);
   -webkit-backdrop-filter: blur(10px);
@@ -402,7 +402,23 @@ button {
 }
 
 .bgm-toggle:hover {
-  background: rgba(37, 41, 33, 0.55);
+  background: rgba(58, 47, 54, 0.58);
+}
+
+.bgm-toggle__icon {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 auto;
+}
+
+.bgm-toggle.is-playing .bgm-toggle__icon {
+  animation: vinylSpin 2.4s linear infinite;
+}
+
+@keyframes vinylSpin {
+  to {
+    transform: rotate(360deg);
+  }
 }
 
 .bgm-toggle:active {
@@ -595,16 +611,19 @@ button {
 
 .hero__handwriting {
   margin-top: clamp(48px, 10vh, 96px);
+  margin-left: auto;
+  margin-right: auto;
+  width: fit-content;
   color: var(--gold-light);
   font-family: "Great Vibes", "Allura", "Dancing Script", cursive;
   font-size: clamp(44px, 11vw, 120px);
   font-weight: 400;
   line-height: 1.05;
-  text-align: center;
+  text-align: left;
   white-space: pre-line;
   position: relative;
   clip-path: inset(0 100% 0 0);
-  animation: writeText 2.8s cubic-bezier(0.25, 0.1, 0.25, 1) forwards, handwritingAlive 3.4s ease-in-out 3s infinite;
+  animation: writeText 4s cubic-bezier(0.25, 0.1, 0.25, 1) forwards, handwritingAlive 3.4s ease-in-out 4.2s infinite;
   text-shadow: 0 2px 18px rgba(20, 22, 18, 0.22);
 }
 
@@ -617,21 +636,55 @@ button {
   height: 0.85em;
   background: var(--gold-light);
   box-shadow: 0 0 10px rgba(242, 201, 216, 0.8);
-  animation: penMove 2.8s cubic-bezier(0.25, 0.1, 0.25, 1) forwards;
+  animation: penMove 4s cubic-bezier(0.25, 0.1, 0.25, 1) forwards;
 }
 
 @keyframes writeText {
-  to {
+  0% {
+    clip-path: inset(0 100% 0 0);
+  }
+  15% {
+    clip-path: inset(0 72% 0 0);
+  }
+  27.5% {
+    clip-path: inset(0 72% 0 0);
+  }
+  57.5% {
+    clip-path: inset(0 17% 0 0);
+  }
+  70% {
+    clip-path: inset(0 17% 0 0);
+  }
+  90% {
+    clip-path: inset(0 0 0 0);
+  }
+  100% {
     clip-path: inset(0 0 0 0);
   }
 }
 
 @keyframes penMove {
   0% {
-    left: 0;
+    left: 0%;
     opacity: 1;
   }
-  98% {
+  15% {
+    left: 28%;
+    opacity: 1;
+  }
+  27.5% {
+    left: 28%;
+    opacity: 1;
+  }
+  57.5% {
+    left: 83%;
+    opacity: 1;
+  }
+  70% {
+    left: 83%;
+    opacity: 1;
+  }
+  90% {
     left: 100%;
     opacity: 1;
   }
