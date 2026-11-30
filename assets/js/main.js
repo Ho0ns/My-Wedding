@@ -207,6 +207,20 @@
     }
   });
 
+  safe("couple photos", function () {
+    var groom = get("couple.groom", {});
+    var bride = get("couple.bride", {});
+    var photos = $$(".person__photo img");
+    if (photos[0]) {
+      if (groom.photo) photos[0].src = groom.photo;
+      if (groom.fullName) photos[0].alt = groom.fullName + " 대표 사진";
+    }
+    if (photos[1]) {
+      if (bride.photo) photos[1].src = bride.photo;
+      if (bride.fullName) photos[1].alt = bride.fullName + " 대표 사진";
+    }
+  });
+
   /* ---------- D-day ---------- */
 
   function daysUntilWedding() {
@@ -584,47 +598,27 @@
     });
   }
 
-  function animateLightbox(direction, newIndex) {
-    if (lightboxAnimating) return;
-    lightboxAnimating = true;
-    var image = $("#lightboxImage");
-    if (!image) {
-      lightboxIndex = newIndex;
-      renderLightbox();
-      lightboxAnimating = false;
-      return;
-    }
-
-    var outX = direction > 0 ? "-110%" : "110%";
-    var inX = direction > 0 ? "110%" : "-110%";
-
-    image.style.transition = "none";
-    image.style.transform = "translateX(0)";
-    void image.offsetWidth;
-    image.style.transition = "transform 0.26s ease, opacity 0.26s ease";
-    image.style.transform = "translateX(" + outX + ")";
-    image.style.opacity = "0";
-
-    window.setTimeout(function () {
-      lightboxIndex = newIndex;
-      renderLightbox();
-      image.style.transition = "none";
-      image.style.transform = "translateX(" + inX + ")";
-      image.style.opacity = "0";
-      void image.offsetWidth;
-      image.style.transition = "transform 0.3s ease, opacity 0.3s ease";
-      image.style.transform = "translateX(0)";
-      image.style.opacity = "1";
-      window.setTimeout(function () {
-        lightboxAnimating = false;
-      }, 320);
-    }, 270);
-  }
-
   function stepLightbox(direction) {
     if (lightboxItems.length <= 1 || lightboxAnimating) return;
-    var newIndex = (lightboxIndex + direction + lightboxItems.length) % lightboxItems.length;
-    animateLightbox(direction, newIndex);
+    lightboxAnimating = true;
+    var image = $("#lightboxImage");
+    var inX = direction > 0 ? "100%" : "-100%";
+
+    lightboxIndex = (lightboxIndex + direction + lightboxItems.length) % lightboxItems.length;
+    renderLightbox();
+
+    if (image) {
+      image.style.transition = "none";
+      image.style.transform = "translateX(" + inX + ")";
+      image.style.opacity = "1";
+      void image.offsetWidth;
+      image.style.transition = "transform 0.22s ease";
+      image.style.transform = "translateX(0)";
+    }
+
+    window.setTimeout(function () {
+      lightboxAnimating = false;
+    }, 240);
   }
 
   function closeLightbox() {

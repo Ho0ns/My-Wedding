@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="신랑 대표 사진 자리">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E7DDCC"/>
+      <stop offset="1" stop-color="#D2C3AE"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#g)"/>
+  <g fill="#A6937A" opacity="0.55">
+    <circle cx="300" cy="250" r="92"/>
+    <path d="M150 700 C170 470 230 360 300 360 C370 360 430 470 450 700 Z"/>
+  </g>
+  <text x="300" y="760" text-anchor="middle" fill="#7A684F" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="22" letter-spacing="6">GROOM</text>
+</svg>
