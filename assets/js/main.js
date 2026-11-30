@@ -192,7 +192,17 @@
   safe("handwriting", function () {
     var holder = $("#heroHandwriting");
     if (!holder) return;
-    holder.textContent = "Our\nWedding Day!";
+    fetch("assets/img/handwriting.svg")
+      .then(function (response) {
+        if (!response.ok) throw new Error("not ok");
+        return response.text();
+      })
+      .then(function (svg) {
+        holder.innerHTML = svg;
+      })
+      .catch(function () {
+        holder.textContent = "Our\nWedding Day!";
+      });
   });
 
   safe("cherry blossoms", function () {

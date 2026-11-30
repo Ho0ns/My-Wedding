@@ -618,107 +618,42 @@ button {
   margin-top: clamp(48px, 10vh, 96px);
   margin-left: auto;
   margin-right: auto;
-  width: fit-content;
+  width: clamp(220px, 52vw, 620px);
   color: var(--gold-light);
-  font-family: "Great Vibes", "Allura", "Dancing Script", cursive;
-  font-size: clamp(44px, 11vw, 120px);
-  font-weight: 400;
-  line-height: 1.05;
-  text-align: left;
-  white-space: pre-line;
-  position: relative;
-  clip-path: inset(0 100% 0 0);
-  animation: writeText 4s cubic-bezier(0.25, 0.1, 0.25, 1) forwards, handwritingAlive 3.4s ease-in-out 4.2s infinite;
-  text-shadow: 0 2px 18px rgba(20, 22, 18, 0.22);
+  filter: drop-shadow(0 2px 18px rgba(20, 22, 18, 0.22));
 }
 
-.hero__handwriting::after {
-  content: "";
-  position: absolute;
-  top: 0.08em;
-  left: 0;
-  width: 2px;
-  height: 0.85em;
-  background: var(--gold-light);
-  box-shadow: 0 0 10px rgba(242, 201, 216, 0.8);
-  animation: penMove 4s cubic-bezier(0.25, 0.1, 0.25, 1) forwards;
+.hero__handwriting svg {
+  width: 100%;
+  height: auto;
+  overflow: visible;
 }
 
-@keyframes writeText {
-  0% {
-    clip-path: inset(0 100% 0 0);
-  }
-  15% {
-    clip-path: inset(0 72% 0 0);
-  }
-  27.5% {
-    clip-path: inset(0 72% 0 0);
-  }
-  57.5% {
-    clip-path: inset(0 17% 0 0);
-  }
-  70% {
-    clip-path: inset(0 17% 0 0);
-  }
-  90% {
-    clip-path: inset(0 0 0 0);
-  }
-  100% {
-    clip-path: inset(0 0 0 0);
-  }
+.hero__handwriting path {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 28;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: drawStroke 0.55s ease forwards;
 }
 
-@keyframes penMove {
-  0% {
-    left: 0%;
-    opacity: 1;
-  }
-  15% {
-    left: 28%;
-    opacity: 1;
-  }
-  27.5% {
-    left: 28%;
-    opacity: 1;
-  }
-  57.5% {
-    left: 83%;
-    opacity: 1;
-  }
-  70% {
-    left: 83%;
-    opacity: 1;
-  }
-  90% {
-    left: 100%;
-    opacity: 1;
-  }
-  100% {
-    left: 100%;
-    opacity: 0;
-  }
-}
-
-@keyframes handwritingAlive {
-  0%,
-  100% {
-    transform: translate3d(0, 0, 0) rotate(0deg);
-  }
-  50% {
-    transform: translate3d(0, -4px, 0) rotate(0.9deg);
+@keyframes drawStroke {
+  to {
+    stroke-dashoffset: 0;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .hero__handwriting {
-    clip-path: none;
+  .hero__handwriting path {
+    stroke-dashoffset: 0;
     animation: none;
   }
-
-  .hero__handwriting::after {
-    display: none;
-  }
 }
+
 
 
 .hero__names {
