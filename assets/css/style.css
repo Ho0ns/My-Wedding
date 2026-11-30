@@ -836,9 +836,21 @@ button {
 }
 
 .person {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 18px;
   min-width: 0;
   padding: 18px 8px;
-  text-align: center;
+  text-align: left;
+}
+
+.person--bride {
+  grid-template-columns: minmax(0, 1fr) auto;
+}
+
+.person__body {
+  min-width: 0;
 }
 
 .person__role {
@@ -2566,7 +2578,13 @@ button {
   }
 
   .person {
+    gap: 12px;
     padding: 14px 2px;
+  }
+
+  .person__photo {
+    width: clamp(92px, 24vw, 120px);
+    padding: 6px 6px 18px;
   }
 
   .person__name {
