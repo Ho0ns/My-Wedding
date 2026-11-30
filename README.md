@@ -56,7 +56,7 @@ python -m http.server 8000
 │  ├─ img
 │  │  ├─ hero.svg              ← 모바일 표지(세로)
 │  │  ├─ hero-wide.svg         ← 데스크톱 표지(가로)
-│  │  ├─ map.svg               ← 약도
+│  │  ├─ map.png               ← 약도 (사용자 제공 지도)
 │  │  ├─ favicon.svg
 │  │  ├─ apple-touch-icon.png
 │  │  ├─ og-cover.png          ← 카카오톡 미리보기 이미지 1200×630

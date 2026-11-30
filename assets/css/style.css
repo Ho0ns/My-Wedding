@@ -1114,8 +1114,8 @@ button {
 
 .map-wrap img {
   width: 100%;
-  aspect-ratio: 1000 / 760;
-  object-fit: cover;
+  height: auto;
+  display: block;
 }
 
 .map-chip {
