@@ -94,11 +94,23 @@ a {
   text-decoration: none;
 }
 
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  color-scheme: light;
+}
+
 button,
 input,
 textarea,
 select {
   font: inherit;
+  color-scheme: light;
+  background-color: var(--paper);
+  color: var(--ink);
 }
 
 button {
@@ -2984,3 +2996,9 @@ button {
     transform: none;
   }
 }
+
+@media (prefers-color-scheme: dark) {
+  :root, html, body { color-scheme: light !important; background: var(--bg); color: var(--ink); }
+  input, textarea, select { background-color: var(--paper); color: var(--ink); }
+}
+
