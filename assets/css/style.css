@@ -615,10 +615,12 @@ button {
 }
 
 .hero__handwriting {
-  margin-top: clamp(48px, 10vh, 96px);
-  margin-left: auto;
-  margin-right: auto;
-  width: clamp(220px, 52vw, 620px);
+  position: absolute;
+  top: calc(var(--safe-top) + 142px);
+  left: 50%;
+  width: min(400px, calc(100vw - 40px));
+  margin: 0;
+  transform: translateX(-50%);
   color: #fffdf8;
   filter: drop-shadow(0 2px 14px rgba(227, 138, 170, 0.55)) drop-shadow(0 0 2px rgba(58, 47, 54, 0.45));
 }
@@ -632,13 +634,13 @@ button {
 .hero__handwriting path {
   fill: none;
   stroke: currentColor;
-  stroke-width: 4;
+  stroke-width: 3;
   stroke-linecap: round;
   stroke-linejoin: round;
   vector-effect: non-scaling-stroke;
   stroke-dasharray: 1;
   stroke-dashoffset: 1;
-  animation: drawStroke 0.75s ease forwards;
+  animation: drawStroke 3s ease forwards;
 }
 
 @keyframes drawStroke {
