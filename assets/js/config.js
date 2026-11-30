@@ -10,7 +10,7 @@ window.WEDDING_CONFIG = {
   site: {
     // 배포 후 실제 주소로 바꿔주세요. 끝에 /는 없어도 됩니다.
     // 예: "https://minjun-seoyeon.pages.dev"
-    url: "https://YOUR-DOMAIN.com",
+    url: "https://ho0ns.github.io/My-Wedding",
     title: "상훈 ♥ 가연의 결혼식에 초대합니다",
     description: "2027년 5월 9일 일요일 오후 12시 50분 · 로얄파크컨벤션",
     ogImage: "assets/img/og-cover.png",
