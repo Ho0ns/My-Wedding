@@ -1268,7 +1268,7 @@ button {
   position: relative;
   overflow: hidden;
   border: 1px solid rgba(52, 55, 47, 0.1);
-  border-radius: 20px;
+  border-radius: 0;
   background: var(--paper);
   box-shadow: var(--shadow);
 }
@@ -1307,6 +1307,7 @@ button {
 
 .location__info {
   padding-top: 6px;
+  text-align: center;
 }
 
 .location__venue {
@@ -1328,6 +1329,7 @@ button {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
+  justify-content: center;
   gap: 8px;
   margin-top: 9px;
   color: var(--ink-2);
@@ -1381,7 +1383,7 @@ button {
   padding: 7px 6px;
   border: 1px solid var(--line);
   border-radius: 12px;
-  background: var(--paper);
+  background: transparent;
   color: var(--ink);
   font-family: var(--sans);
   font-size: 11.5px;
@@ -1393,7 +1395,7 @@ button {
 
 .map-btn:hover {
   border-color: var(--line-strong);
-  background: var(--white);
+  background: transparent;
 }
 
 .map-btn:active {
@@ -2682,7 +2684,6 @@ button {
     font-size: 9.5px;
   }
 
-  .map-wrap,
   .guestbook-form,
   .accounts {
     border-radius: 16px;

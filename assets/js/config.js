@@ -52,7 +52,7 @@ window.WEDDING_CONFIG = {
     timeKorean: "오후 12시 50분",
     timeShort: "12:50",
     venue: "로얄파크컨벤션",
-    hall: "", // 예: "파크홀". 모르면 비워두세요.
+    hall: "1층 파크홀",
     address: "서울특별시 용산구 이태원로 29",
     addressDetail: "전쟁기념관 내",
     lat: 37.5369663,
@@ -164,7 +164,7 @@ window.WEDDING_CONFIG = {
     supabaseAnonKey: "", // Supabase anon public key (service_role 키는 절대 넣지 마세요)
     table: "guestbook",
     title: "축하의 한마디",
-    subtitle: "로그인 없이 누구나 따뜻한 마음을 남길 수 있어요.",
+    subtitle: "우리에게 달린 첫 댓글처럼, 한 마디의 축하를 남겨주세요.",
     maxNameLength: 20,
     maxMessageLength: 200,
     rateLimitSeconds: 20,
