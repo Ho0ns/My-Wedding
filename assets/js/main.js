@@ -202,7 +202,7 @@
           return '<span class="space" aria-hidden="true">&nbsp;</span>';
         }
         var span = '<span style="animation-delay:' + delay.toFixed(2) + 's">' + char + "</span>";
-        delay += 0.075;
+        delay += 0.055 + Math.random() * 0.03;
         return span;
       })
       .join("");
