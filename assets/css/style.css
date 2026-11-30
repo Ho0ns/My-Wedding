@@ -632,7 +632,7 @@ button {
 .hero__handwriting path {
   fill: none;
   stroke: currentColor;
-  stroke-width: 32;
+  stroke-width: 4;
   stroke-linecap: round;
   stroke-linejoin: round;
   vector-effect: non-scaling-stroke;
@@ -828,10 +828,9 @@ button {
 }
 
 .couple {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
-  align-items: center;
-  gap: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
   margin-top: clamp(44px, 7vw, 64px);
 }
 

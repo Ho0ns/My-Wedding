@@ -13,8 +13,8 @@ text_lines = ["Our", "Wedding Day!"]
 line_gap = 120
 
 # Timing
-letter_dur = 0.4
-pause = 0.4
+letter_dur = 0.2
+pause = 0.2
 groups = ["Our", "Wedding", "Day!"]
 # Map each character to its group pause schedule:
 # We'll assign delay sequentially across all characters, adding pause after 'r' and 'g'.
@@ -62,7 +62,7 @@ for line_idx, line in enumerate(text_lines):
         max_x = x
 
 # Build SVG
-total_width = max_x + 40
+total_width = max_x + 401
 total_height = asc - desc + (len(text_lines) - 1) * (asc - desc + line_gap) + 40
 viewbox = f"0 {desc - 20} {total_width} {total_height}"
 
