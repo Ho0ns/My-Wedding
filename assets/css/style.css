@@ -1139,7 +1139,7 @@ button {
 .calendar-card {
   padding: clamp(20px, 3.2vw, 32px);
   border: 1px solid rgba(58, 47, 54, 0.1);
-  border-radius: 24px;
+  border-radius: 0;
   background: rgba(255, 250, 252, 0.86);
   box-shadow: 0 20px 52px rgba(58, 47, 54, 0.1);
   -webkit-backdrop-filter: blur(10px);
@@ -2638,7 +2638,7 @@ button {
 
   .calendar-card {
     padding: 18px;
-    border-radius: 16px;
+    border-radius: 0;
   }
 
   .calendar-card__head {
@@ -2682,7 +2682,6 @@ button {
   }
 
   .map-wrap,
-  .calendar-card,
   .guestbook-form,
   .accounts {
     border-radius: 16px;

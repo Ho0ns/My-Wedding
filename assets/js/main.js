@@ -340,7 +340,7 @@
     var info = weddingParts();
     if (!holder || !info) return;
 
-    var weekdays = ["일", "월", "화", "수", "목", "금", "토"];
+    var weekdays = ["S", "M", "T", "W", "T", "F", "S"];
     var fragment = document.createDocumentFragment();
 
     weekdays.forEach(function (name) {
