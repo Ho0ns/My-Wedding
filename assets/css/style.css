@@ -594,65 +594,74 @@ button {
 }
 
 .hero__handwriting {
-  margin-top: clamp(52px, 11vh, 110px);
+  margin-top: clamp(48px, 10vh, 96px);
   color: var(--gold-light);
   font-family: "Great Vibes", "Allura", "Dancing Script", cursive;
-  font-size: clamp(34px, 8vw, 68px);
-  font-weight: 600;
+  font-size: clamp(44px, 11vw, 120px);
+  font-weight: 400;
   line-height: 1.05;
   text-align: center;
+  white-space: pre-line;
+  position: relative;
+  clip-path: inset(0 100% 0 0);
+  animation: writeText 2.8s cubic-bezier(0.25, 0.1, 0.25, 1) forwards, handwritingAlive 3.4s ease-in-out 3s infinite;
   text-shadow: 0 2px 18px rgba(20, 22, 18, 0.22);
-  animation: handwritingAlive 3.2s ease-in-out 1.4s infinite;
 }
 
-.hero__handwriting span {
-  display: inline-block;
-  opacity: 0;
-  transform: translate3d(0, 0.65em, 0) rotate(-14deg) scale(0.72);
-  animation: letterIn 0.62s cubic-bezier(0.18, 0.85, 0.25, 1) forwards;
-  will-change: transform, opacity;
+.hero__handwriting::after {
+  content: "";
+  position: absolute;
+  top: 0.08em;
+  left: 0;
+  width: 2px;
+  height: 0.85em;
+  background: var(--gold-light);
+  box-shadow: 0 0 10px rgba(242, 201, 216, 0.8);
+  animation: penMove 2.8s cubic-bezier(0.25, 0.1, 0.25, 1) forwards;
 }
 
-.hero__handwriting span.space {
-  width: 0.28em;
-}
-
-@keyframes letterIn {
-  0% {
-    opacity: 0;
-    transform: translate3d(0, 0.65em, 0) rotate(-14deg) scale(0.72);
+@keyframes writeText {
+  to {
+    clip-path: inset(0 0 0 0);
   }
-  60% {
+}
+
+@keyframes penMove {
+  0% {
+    left: 0;
     opacity: 1;
-    transform: translate3d(0, -0.08em, 0) rotate(3deg) scale(1.04);
+  }
+  98% {
+    left: 100%;
+    opacity: 1;
   }
   100% {
-    opacity: 1;
-    transform: translate3d(0, 0, 0) rotate(0deg) scale(1);
+    left: 100%;
+    opacity: 0;
   }
 }
 
 @keyframes handwritingAlive {
   0%,
   100% {
-    transform: translate3d(0, 0, 0) rotate(0deg) scale(1);
+    transform: translate3d(0, 0, 0) rotate(0deg);
   }
   50% {
-    transform: translate3d(0, -4px, 0) rotate(1.2deg) scale(1.01);
+    transform: translate3d(0, -4px, 0) rotate(0.9deg);
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .hero__handwriting {
+    clip-path: none;
     animation: none;
   }
 
-  .hero__handwriting span {
-    opacity: 1;
-    transform: none;
-    animation: none;
+  .hero__handwriting::after {
+    display: none;
   }
 }
+
 
 .hero__names {
   display: flex;

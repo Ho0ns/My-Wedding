@@ -192,20 +192,7 @@
   safe("handwriting", function () {
     var holder = $("#heroHandwriting");
     if (!holder) return;
-    var text = "Our\nWedding Day!";
-    var delay = 0;
-    holder.innerHTML = text
-      .split("")
-      .map(function (char) {
-        if (char === "\n") return "<br>";
-        if (char === " ") {
-          return '<span class="space" aria-hidden="true">&nbsp;</span>';
-        }
-        var span = '<span style="animation-delay:' + delay.toFixed(2) + 's">' + char + "</span>";
-        delay += 0.055 + Math.random() * 0.03;
-        return span;
-      })
-      .join("");
+    holder.textContent = "Our\nWedding Day!";
   });
 
   safe("cherry blossoms", function () {
