@@ -524,8 +524,8 @@ button {
 
 .hero__petals .petal {
   position: absolute;
-  top: -12%;
-  left: var(--left, 50%);
+  top: 0;
+  left: 0;
   width: var(--size, 14px);
   height: var(--size, 14px);
   opacity: 0;
@@ -538,14 +538,17 @@ button {
 
 @keyframes cherryFall {
   0% {
-    transform: translate3d(0, -12vh, 0) rotate(0deg);
+    transform: translate3d(var(--startX, -10vw), var(--startY, -12vh), 0) rotate(var(--rot0, 0deg));
     opacity: 0;
   }
-  8% {
+  10% {
     opacity: var(--opacity, 0.82);
   }
+  50% {
+    transform: translate3d(var(--midX, 40vw), var(--midY, 45vh), 0) rotate(var(--rotMid, 180deg));
+  }
   100% {
-    transform: translate3d(var(--drift, 40px), 112vh, 0) rotate(540deg);
+    transform: translate3d(var(--endX, 85vw), var(--endY, 110vh), 0) rotate(var(--rotEnd, 420deg));
     opacity: 0;
   }
 }
