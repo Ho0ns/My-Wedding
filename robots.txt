@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /
+
+# 검색엔진 색인만 차단합니다. 링크를 아는 사람의 접근은 막지 못합니다.
+# index.html 의 <meta name="robots" content="noindex, nofollow"> 와 함께 사용하세요.
