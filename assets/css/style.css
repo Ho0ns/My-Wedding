@@ -2208,26 +2208,35 @@ button {
   text-align: center;
 }
 
-.footer__thanks {
-  margin-bottom: 11px;
-  color: rgba(247, 241, 230, 0.42);
-  font-family: var(--serif);
-  font-size: 11.5px;
-  letter-spacing: 0.02em;
-  line-height: 1.6;
+.footer__photo {
+  width: min(100%, 300px);
+  margin: 0 auto 20px;
+  overflow: hidden;
+  aspect-ratio: 3 / 4;
+  border-radius: 10px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
 }
 
-.footer__names {
+.footer__photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 35%;
+}
+
+.footer__thank-you,
+.footer__names-en {
   color: var(--paper);
-  font-family: var(--serif);
-  font-size: 19px;
-  letter-spacing: 0.1em;
-  line-height: 1.5;
+  font-family: "Great Vibes", "GreatVibes", cursive;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.4;
+  text-align: center;
 }
 
-.footer__names span[aria-hidden] {
-  color: var(--gold-light);
-  font-size: 13px;
+.footer__names-en {
+  margin-top: 28px;
 }
 
 .footer__date {
@@ -3155,7 +3164,8 @@ button {
     color: #000;
   }
 
-  .footer__names,
+  .footer__thank-you,
+  .footer__names-en,
   .footer__date,
   .footer__copy {
     color: #000;
