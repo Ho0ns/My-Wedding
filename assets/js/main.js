@@ -582,7 +582,7 @@
       button.className = "gallery-item";
       button.setAttribute("aria-label", (photo.alt || "사진 " + (index + 1)) + " 크게 보기");
       button.dataset.index = String(index);
-      if (index >= galleryInitial) button.hidden = true;
+      if (index >= galleryInitial) button.classList.add("is-collapsed");
 
       var image = document.createElement("img");
       image.src = photo.src;
@@ -639,7 +639,8 @@
       more.addEventListener("click", function () {
         expanded = !expanded;
         $$(".gallery-item", grid).forEach(function (button, index) {
-          button.hidden = !expanded && index >= galleryInitial;
+          var shouldCollapse = !expanded && index >= galleryInitial;
+          button.classList.toggle("is-collapsed", shouldCollapse);
         });
         renderMoreState();
         if (!expanded) {

@@ -4,6 +4,7 @@
    ============================================================ */
 
 :root {
+  interpolate-size: allow-keywords;
   --bg: #fdf4f7;
   --bg-2: #f8e8ee;
   --bg-3: #f0d8e2;
@@ -1081,6 +1082,7 @@ button {
   display: block;
   aspect-ratio: 1 / 1;
   overflow: hidden;
+  max-height: 420px;
   padding: 8px 8px 24px;
   border: 0;
   border-radius: 4px;
@@ -1088,7 +1090,17 @@ button {
   box-shadow: 0 8px 20px rgba(31, 34, 27, 0.14);
   cursor: zoom-in;
   transform: rotate(-1.5deg);
-  transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease);
+  transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease),
+    opacity 0.4s var(--ease), max-height 0.45s var(--ease), padding 0.45s var(--ease);
+}
+
+.gallery-item.is-collapsed {
+  opacity: 0;
+  max-height: 0;
+  padding-top: 0;
+  padding-bottom: 0;
+  pointer-events: none;
+  transform: scale(0.96) rotate(-1.5deg);
 }
 
 .gallery-item:nth-child(3n) {
@@ -1532,6 +1544,16 @@ button {
 
 .acc {
   border-bottom: 1px solid var(--line);
+}
+
+.acc::details-content {
+  overflow: hidden;
+  height: 0;
+  transition: height 0.35s var(--ease), content-visibility 0.35s allow-discrete;
+}
+
+.acc[open]::details-content {
+  height: auto;
 }
 
 .acc summary {
