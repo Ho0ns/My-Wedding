@@ -665,10 +665,10 @@ button {
   justify-content: center;
   gap: 0.13em;
   color: var(--white);
-  font-family: var(--serif);
-  font-size: clamp(42px, 9.4vw, 88px);
+  font-family: "Great Vibes", "GreatVibes", cursive;
+  font-size: clamp(48px, 10vw, 96px);
   font-weight: 400;
-  letter-spacing: 0.005em;
+  letter-spacing: 0;
   line-height: 1.18;
   text-shadow: 0 4px 32px rgba(16, 19, 14, 0.24);
   animation: heroUp 1.05s var(--ease) 0.2s both;
@@ -920,9 +920,9 @@ button {
 .person__intro {
   margin-top: 10px;
   color: var(--ink-2);
-  font-family: var(--sans);
-  font-size: 12px;
-  line-height: 1.7;
+  font-family: "Great Vibes", "GreatVibes", cursive;
+  font-size: clamp(20px, 3.2vw, 28px);
+  line-height: 1.6;
   white-space: pre-line;
 }
 
@@ -2499,7 +2499,7 @@ button {
   }
 
   .hero__names {
-    font-size: clamp(40px, 12.5vw, 54px);
+    font-size: clamp(44px, 13vw, 60px);
   }
 
   .hero__amp {
@@ -2878,7 +2878,7 @@ button {
 
 @media (max-width: 380px) {
   .hero__names {
-    font-size: 38px;
+    font-size: 42px;
   }
 
   .hero__date {
