@@ -310,7 +310,8 @@ button {
 
 .section--gallery,
 .section--location,
-.section--accounts {
+.section--accounts,
+.section--couple-summary {
   background: var(--bg-2);
 }
 
@@ -947,7 +948,7 @@ button {
   gap: clamp(16px, 4vw, 32px);
   background: var(--bg-2);
   padding: clamp(24px, 4vw, 36px) clamp(20px, 5vw, 32px);
-  margin-top: clamp(32px, 5vw, 48px);
+  margin-top: 0;
   text-align: center;
 }
 
