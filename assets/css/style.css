@@ -3,6 +3,30 @@
    Palette: warm ivory, olive, antique gold, dusty rose
    ============================================================ */
 
+@font-face {
+  font-family: "Goorm Sans";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/2408@1.0/goorm-sans-regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Goorm Sans";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/2408@1.0/goorm-sans-medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Goorm Sans";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/2408@1.0/goorm-sans-bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   interpolate-size: allow-keywords;
   --bg: #fdf4f7;
@@ -23,7 +47,7 @@
   --kakao: #fee500;
   --kakao-ink: #191600;
   --white: #fffdf8;
-  --serif: "Suseong Batang", "Gowun Batang", "Nanum Myeongjo", "Apple SD Gothic Neo", "Batang", serif;
+  --serif: "Goorm Sans", "Gowun Batang", "Nanum Myeongjo", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
   --latin: "Cormorant Garamond", "Georgia", "Times New Roman", serif;
   --sans: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic",
     "Noto Sans KR", "Segoe UI", sans-serif;
