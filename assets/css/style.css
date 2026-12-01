@@ -261,7 +261,7 @@ button {
 
 .section-head h2 {
   margin-top: 15px;
-  font-size: clamp(25px, 4.2vw, 36px);
+  font-size: clamp(24px, 4.2vw, 35px);
   font-weight: 400;
   letter-spacing: -0.015em;
   line-height: 1.45;
@@ -2465,7 +2465,7 @@ button {
 
   .section-head h2 {
     margin-top: 13px;
-    font-size: 24px;
+    font-size: 23px;
   }
 
   .section-sub {

@@ -48,7 +48,7 @@ window.WEDDING_CONFIG = {
     // 한국 시간 기준입니다. (아래 값은 2027-05-09 12:50 KST)
     dateISO: "2027-05-09T12:50:00+09:00",
     displayDate: "2027. 05. 09 SUN",
-    dateKorean: "2027년 5월 9일, 일요일",
+    dateKorean: "2027년 5월 9일 일요일 오후 12시 50분",
     timeKorean: "오후 12시 50분",
     timeShort: "12:50",
     venue: "로얄파크컨벤션",
