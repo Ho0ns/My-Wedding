@@ -1130,6 +1130,11 @@ button {
   transition: transform 0.75s var(--ease), filter 0.5s var(--ease);
 }
 
+.gallery-item[data-index="9"] img {
+  transform: rotate(-90deg);
+  transform-origin: center center;
+}
+
 .gallery-item::after {
   content: "";
   position: absolute;
