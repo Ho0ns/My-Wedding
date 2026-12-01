@@ -1125,7 +1125,6 @@ button {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  image-orientation: none;
   border-radius: 2px;
   transition: transform 0.75s var(--ease), filter 0.5s var(--ease);
 }
