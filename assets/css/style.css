@@ -2263,8 +2263,12 @@ button {
 }
 
 .footer__content {
-  max-width: 420px;
-  margin: 0 auto;
+  position: absolute;
+  top: 30%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(90%, 420px);
+  text-align: center;
 }
 
 .footer__thank-you,
