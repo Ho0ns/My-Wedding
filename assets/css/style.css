@@ -343,7 +343,7 @@ button {
   gap: 12px;
   color: var(--gold-dark);
   font-family: var(--latin);
-  font-size: 11px;
+  font-size: 15px;
   font-weight: 500;
   letter-spacing: 0.32em;
   line-height: 1.4;
@@ -1975,11 +1975,12 @@ button {
 }
 
 .accounts__panel {
-  max-height: 0;
+  max-height: 0px;
   overflow: hidden;
   opacity: 0;
   padding: 0 22px;
   border-top: 1px solid transparent;
+  will-change: max-height, opacity;
   transition: max-height 0.8s var(--ease), opacity 0.8s var(--ease),
     padding 0.8s var(--ease), border-top-color 0.8s var(--ease);
 }
@@ -1989,6 +1990,8 @@ button {
   opacity: 1;
   padding: 0 22px 24px;
   border-top-color: var(--line);
+  transition: max-height 2s var(--ease), opacity 2s var(--ease),
+    padding 2s var(--ease), border-top-color 2s var(--ease);
 }
 
 .accounts__notice {
@@ -2677,7 +2680,7 @@ button {
 
   .eyebrow {
     gap: 9px;
-    font-size: 10px;
+    font-size: 15px;
     letter-spacing: 0.27em;
   }
 
