@@ -376,6 +376,24 @@
     setText($("#dayDday"), label);
   });
 
+  safe("together days", function () {
+    var start = new Date("2025-08-30T00:00:00+09:00");
+    if (Number.isNaN(start.getTime())) return;
+    var formatter = new Intl.DateTimeFormat("en-CA", {
+      timeZone: "Asia/Seoul",
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit"
+    });
+    function utcDay(date) {
+      var map = {};
+      formatter.formatToParts(date).forEach(function (part) { map[part.type] = part.value; });
+      return Date.UTC(Number(map.year), Number(map.month) - 1, Number(map.day));
+    }
+    var days = Math.floor((utcDay(new Date()) - utcDay(start)) / 86400000);
+    setText($("#togetherDays"), String(Math.max(0, days)));
+  });
+
   /* ---------- mini calendar ---------- */
 
   function weddingParts() {

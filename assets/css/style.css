@@ -74,6 +74,12 @@
   --chip-bg-hover: rgba(58, 47, 54, 0.58);
   --cal-sun: #c97b96;
   --cal-sat: #7b8fa3;
+  --chat-groom-bg: #a65f7a;
+  --chat-groom-fg: #fffafc;
+  --chat-bride-bg: #f5dce6;
+  --chat-bride-fg: #3a2f36;
+  --chat-both-bg: #c9899f;
+  --chat-both-fg: #fffafc;
 }
 
 /* ============================================================
@@ -111,6 +117,12 @@ html[data-theme="olive"] {
   --chip-bg-hover: rgba(47, 58, 40, 0.62);
   --cal-sun: #7a9563;
   --cal-sat: #77899c;
+  --chat-groom-bg: #5c7547;
+  --chat-groom-fg: #fcfdf9;
+  --chat-bride-bg: #e1ead6;
+  --chat-bride-fg: #2f3a28;
+  --chat-both-bg: #8a9f73;
+  --chat-both-fg: #fcfdf9;
 }
 
 html[data-theme="sky"] {
@@ -144,6 +156,12 @@ html[data-theme="sky"] {
   --chip-bg-hover: rgba(43, 56, 67, 0.62);
   --cal-sun: #7d9fba;
   --cal-sat: #7b8fa3;
+  --chat-groom-bg: #5d84a3;
+  --chat-groom-fg: #fbfdff;
+  --chat-bride-bg: #dceaf2;
+  --chat-bride-fg: #2b3843;
+  --chat-both-bg: #91b1c6;
+  --chat-both-fg: #fbfdff;
 }
 
 *,
@@ -335,7 +353,8 @@ button {
 .section--gallery,
 .section--location,
 .section--accounts,
-.section--couple-summary {
+.section--couple-summary,
+.section--together {
   background: var(--bg-2);
 }
 
@@ -1155,6 +1174,137 @@ button {
 .couple__heart .icon {
   width: 15px;
   height: 15px;
+}
+
+/* ---------- together ---------- */
+
+.together {
+  text-align: center;
+}
+
+.together__since {
+  margin: 0 0 10px;
+  font-family: var(--sans);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  color: var(--ink-3);
+}
+
+.together__count {
+  margin: 0;
+  font-family: var(--serif);
+  color: var(--ink);
+  line-height: 1.4;
+}
+
+.together__days {
+  display: block;
+  font-family: var(--latin);
+  font-size: clamp(52px, 10vw, 72px);
+  font-weight: 300;
+  line-height: 1;
+  color: var(--gold-dark);
+  letter-spacing: 0.02em;
+}
+
+.together__unit {
+  display: block;
+  margin-top: 12px;
+  font-size: clamp(16px, 2.8vw, 20px);
+  color: var(--ink-2);
+}
+
+/* ---------- interview / chat ---------- */
+
+.chat {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.chat__cut {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 22px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.chat__cut:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.chat__cut-label {
+  margin: 0 0 6px;
+  font-family: var(--serif);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink);
+  text-align: center;
+}
+
+.chat__msg {
+  display: flex;
+  flex-direction: column;
+  max-width: min(82%, 520px);
+}
+
+.chat__msg--groom {
+  align-self: flex-start;
+  align-items: flex-start;
+}
+
+.chat__msg--bride {
+  align-self: flex-end;
+  align-items: flex-end;
+}
+
+.chat__msg--both {
+  align-self: center;
+  align-items: center;
+  max-width: min(90%, 560px);
+}
+
+.chat__name {
+  margin: 0 0 6px;
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ink-3);
+  letter-spacing: 0.02em;
+}
+
+.chat__msg--groom .chat__name { padding-left: 4px; }
+.chat__msg--bride .chat__name { padding-right: 4px; }
+
+.chat__bubble {
+  margin: 0;
+  padding: 12px 16px;
+  font-family: var(--sans);
+  font-size: 13px;
+  line-height: 1.7;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+.chat__msg--groom .chat__bubble {
+  background: var(--chat-groom-bg);
+  color: var(--chat-groom-fg);
+  border-radius: 18px 18px 18px 4px;
+}
+
+.chat__msg--bride .chat__bubble {
+  background: var(--chat-bride-bg);
+  color: var(--chat-bride-fg);
+  border-radius: 18px 18px 4px 18px;
+}
+
+.chat__msg--both .chat__bubble {
+  background: var(--chat-both-bg);
+  color: var(--chat-both-fg);
+  border-radius: 18px;
+  text-align: center;
 }
 
 /* ---------- gallery ---------- */
