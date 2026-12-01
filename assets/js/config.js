@@ -20,7 +20,7 @@ window.WEDDING_CONFIG = {
   couple: {
     groom: {
       role: "신랑",
-      name: "상훈",
+      name: "Sanghoon",
       fullName: "한상훈",
       englishName: "SANGHOON",
       phone: "010-3234-2969", // 실제 번호로 바꿔주세요.
@@ -32,7 +32,7 @@ window.WEDDING_CONFIG = {
     },
     bride: {
       role: "신부",
-      name: "가연",
+      name: "Gayeun",
       fullName: "임가연",
       englishName: "GAYEUN",
       phone: "010-8477-9102", // 실제 번호로 바꿔주세요.
@@ -77,7 +77,7 @@ window.WEDDING_CONFIG = {
     alt: "상훈과 가연의 결혼식 초대 이미지",
     eyebrow: "WEDDING INVITATION",
     tagline: "THE BEGINNING OF US",
-    venueDetail: "1층 파크홀",
+    venueDetail: "1F Park Hall",
   },
 
   invitation: {
