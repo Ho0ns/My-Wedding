@@ -12,7 +12,7 @@ window.WEDDING_CONFIG = {
     // 예: "https://minjun-seoyeon.pages.dev"
     url: "https://ho0ns.github.io/My-Wedding",
     title: "상훈 ♥ 가연의 결혼식에 초대합니다",
-    description: "2027년 5월 9일 일요일 오후 12시 50분 · 로얄파크컨벤션 1층 파크홀",
+    description: "2027년 5월 9일 일요일 오후 12시 50분 · Royal Park Convention 1F Park Hall",
     ogImage: "assets/img/og-cover.png",
     themeColor: "#FDF4F7",
   },
@@ -51,7 +51,7 @@ window.WEDDING_CONFIG = {
     dateKorean: "2027년 5월 9일, 일요일",
     timeKorean: "오후 12시 50분",
     timeShort: "12:50",
-    venue: "로얄파크컨벤션",
+    venue: "Royal Park Convention",
     hall: "1층 파크홀",
     address: "서울특별시 용산구 이태원로 29",
     addressDetail: "1층 파크홀",
