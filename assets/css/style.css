@@ -1192,14 +1192,14 @@ button {
 
 .together__count {
   margin: 0;
-  font-family: var(--serif);
+  font-family: "Goorm Sans", var(--serif);
   color: var(--ink);
   line-height: 1.4;
 }
 
 .together__days {
   display: block;
-  font-family: var(--latin);
+  font-family: "Goorm Sans", var(--serif);
   font-size: clamp(52px, 10vw, 72px);
   font-weight: 300;
   line-height: 1;
@@ -1495,6 +1495,7 @@ button {
   padding-right: clamp(4px, 3vw, 34px);
   border-right: 1px solid var(--line);
   text-align: center;
+  font-family: "Goorm Sans", var(--serif);
 }
 
 .day__dday {
@@ -1502,7 +1503,7 @@ button {
   width: fit-content;
   margin: 8px auto 0;
   color: var(--gold);
-  font-family: var(--latin);
+  font-family: "Goorm Sans", var(--serif);
   font-size: clamp(22px, 4vw, 32px);
   font-weight: 700;
   letter-spacing: 0.12em;
