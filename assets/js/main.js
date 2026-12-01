@@ -170,6 +170,58 @@
     if (meta && get("site.themeColor")) meta.setAttribute("content", get("site.themeColor"));
   });
 
+  safe("dev theme picker", function () {
+    var toggle = $("#devThemeToggle");
+    var panel = $("#devThemePanel");
+    var options = $$(".dev-theme__option");
+    if (!toggle || !panel || !options.length) return;
+
+    var THEME_COLORS = { blossom: "#FDF4F7", olive: "#F6F8F2", sky: "#F4F8FB" };
+    var STORAGE_KEY = "wedding-theme";
+
+    function apply(theme) {
+      if (theme === "blossom") html.removeAttribute("data-theme");
+      else html.setAttribute("data-theme", theme);
+
+      options.forEach(function (button) {
+        button.classList.toggle(
+          "is-active",
+          button.getAttribute("data-theme-value") === theme
+        );
+      });
+
+      var meta = $('meta[name="theme-color"]');
+      if (meta && THEME_COLORS[theme]) meta.setAttribute("content", THEME_COLORS[theme]);
+
+      try {
+        localStorage.setItem(STORAGE_KEY, theme);
+      } catch (error) {
+        /* storage unavailable */
+      }
+    }
+
+    toggle.addEventListener("click", function () {
+      var open = toggle.getAttribute("aria-expanded") === "true";
+      toggle.setAttribute("aria-expanded", String(!open));
+      toggle.setAttribute("aria-label", open ? "테마 선택 열기" : "테마 선택 닫기");
+      panel.hidden = open;
+    });
+
+    options.forEach(function (button) {
+      button.addEventListener("click", function () {
+        apply(button.getAttribute("data-theme-value"));
+      });
+    });
+
+    var saved = null;
+    try {
+      saved = localStorage.getItem(STORAGE_KEY);
+    } catch (error) {
+      /* storage unavailable */
+    }
+    if (saved && THEME_COLORS[saved]) apply(saved);
+  });
+
   safe("footer", function () {
     var copy = $(".footer__copy");
     if (copy) {

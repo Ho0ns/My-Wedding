@@ -34,6 +34,91 @@
   --shadow: 0 24px 60px rgba(62, 55, 43, 0.08);
   --safe-top: env(safe-area-inset-top, 0px);
   --safe-bottom: env(safe-area-inset-bottom, 0px);
+
+  /* 테마 공통 파생 색상 */
+  --dark-bg: #3a2f36;
+  --veil-top: rgba(253, 244, 247, 0.2);
+  --veil-mid: rgba(253, 244, 247, 0);
+  --veil-bottom: rgba(40, 28, 34, 0.48);
+  --veil-glow: rgba(36, 24, 30, 0.32);
+  --petal-1: rgba(255, 245, 248, 0.95);
+  --petal-2: rgba(236, 160, 182, 0.72);
+  --petal-3: rgba(214, 126, 156, 0.35);
+  --accent-shadow: rgba(227, 138, 170, 0.55);
+  --chip-bg: rgba(58, 47, 54, 0.42);
+  --chip-bg-hover: rgba(58, 47, 54, 0.58);
+  --cal-sun: #c97b96;
+  --cal-sat: #7b8fa3;
+}
+
+/* ============================================================
+   개발자용 테마 (data-theme) — 기본값은 blossom
+   ============================================================ */
+
+html[data-theme="olive"] {
+  --bg: #f6f8f2;
+  --bg-2: #ecf1e5;
+  --bg-3: #dfe8d4;
+  --paper: #fcfdf9;
+  --ink: #2f3a28;
+  --ink-2: #5d6b52;
+  --ink-3: #8f9a84;
+  --line: rgba(47, 58, 40, 0.12);
+  --line-strong: rgba(47, 58, 40, 0.24);
+  --gold: #7a9563;
+  --gold-dark: #5c7547;
+  --gold-light: #d7e2cb;
+  --sage: #9aab8c;
+  --sage-dark: #6b7e5a;
+  --rose: #8ca274;
+  --white: #fbfdf8;
+  --shadow: 0 24px 60px rgba(70, 85, 50, 0.1);
+  --dark-bg: #2f3a28;
+  --veil-top: rgba(246, 248, 242, 0.2);
+  --veil-mid: rgba(246, 248, 242, 0);
+  --veil-bottom: rgba(32, 42, 26, 0.5);
+  --veil-glow: rgba(28, 38, 22, 0.34);
+  --petal-1: rgba(250, 253, 244, 0.95);
+  --petal-2: rgba(150, 175, 120, 0.72);
+  --petal-3: rgba(110, 140, 85, 0.35);
+  --accent-shadow: rgba(122, 149, 99, 0.55);
+  --chip-bg: rgba(47, 58, 40, 0.46);
+  --chip-bg-hover: rgba(47, 58, 40, 0.62);
+  --cal-sun: #7a9563;
+  --cal-sat: #77899c;
+}
+
+html[data-theme="sky"] {
+  --bg: #f4f8fb;
+  --bg-2: #e7f0f6;
+  --bg-3: #d6e6ef;
+  --paper: #fbfdff;
+  --ink: #2b3843;
+  --ink-2: #586a78;
+  --ink-3: #8b9aa7;
+  --line: rgba(43, 56, 67, 0.12);
+  --line-strong: rgba(43, 56, 67, 0.24);
+  --gold: #7d9fba;
+  --gold-dark: #5d84a3;
+  --gold-light: #d7e8f2;
+  --sage: #9db9cb;
+  --sage-dark: #6b90a8;
+  --rose: #8aadc4;
+  --white: #fbfdff;
+  --shadow: 0 24px 60px rgba(60, 85, 105, 0.1);
+  --dark-bg: #2b3843;
+  --veil-top: rgba(244, 248, 251, 0.2);
+  --veil-mid: rgba(244, 248, 251, 0);
+  --veil-bottom: rgba(28, 40, 50, 0.5);
+  --veil-glow: rgba(24, 34, 44, 0.34);
+  --petal-1: rgba(250, 253, 255, 0.95);
+  --petal-2: rgba(153, 184, 203, 0.72);
+  --petal-3: rgba(111, 156, 184, 0.35);
+  --accent-shadow: rgba(153, 184, 203, 0.6);
+  --chip-bg: rgba(43, 56, 67, 0.46);
+  --chip-bg-hover: rgba(43, 56, 67, 0.62);
+  --cal-sun: #7d9fba;
+  --cal-sat: #7b8fa3;
 }
 
 *,
@@ -397,7 +482,7 @@ button {
   padding: 0;
   border: 1px solid rgba(255, 253, 248, 0.28);
   border-radius: 50%;
-  background: rgba(58, 47, 54, 0.42);
+  background: var(--chip-bg);
   color: var(--white);
   box-shadow: 0 6px 20px rgba(20, 22, 18, 0.08);
   -webkit-backdrop-filter: blur(10px);
@@ -407,7 +492,7 @@ button {
 }
 
 .bgm-toggle:hover {
-  background: rgba(58, 47, 54, 0.58);
+  background: var(--chip-bg-hover);
 }
 
 .bgm-toggle__icon {
@@ -528,11 +613,11 @@ button {
   background:
     linear-gradient(
       180deg,
-      rgba(253, 244, 247, 0.2) 0%,
-      rgba(253, 244, 247, 0) 24%,
-      rgba(40, 28, 34, 0.48) 100%
+      var(--veil-top) 0%,
+      var(--veil-mid) 24%,
+      var(--veil-bottom) 100%
     ),
-    radial-gradient(90% 65% at 50% 98%, rgba(36, 24, 30, 0.32), transparent 70%);
+    radial-gradient(90% 65% at 50% 98%, var(--veil-glow), transparent 70%);
 }
 
 .hero__petals {
@@ -550,7 +635,7 @@ button {
   width: var(--size, 14px);
   height: var(--size, 14px);
   opacity: 0;
-  background: radial-gradient(circle at 30% 30%, rgba(255, 245, 248, 0.95), rgba(236, 160, 182, 0.72) 55%, rgba(214, 126, 156, 0.35));
+  background: radial-gradient(circle at 30% 30%, var(--petal-1), var(--petal-2) 55%, var(--petal-3));
   border-radius: 0 100% 0 100%;
   filter: blur(0.9px);
   animation: cherryFall var(--duration, 9s) linear var(--delay, 0s) infinite;
@@ -623,7 +708,7 @@ button {
   transform: translateX(-50%);
   color: #fffdf8;
   font-family: "GreatVibes", "Segoe Script", cursive;
-  filter: drop-shadow(0 2px 14px rgba(227, 138, 170, 0.55)) drop-shadow(0 0 2px rgba(58, 47, 54, 0.45));
+  filter: drop-shadow(0 2px 14px var(--accent-shadow)) drop-shadow(0 0 2px rgba(58, 47, 54, 0.45));
 }
 
 .hero__handwriting svg {
@@ -1206,11 +1291,11 @@ button {
 }
 
 .cal-day--sun {
-  color: #c97b96;
+  color: var(--cal-sun);
 }
 
 .cal-day--sat {
-  color: #7b8fa3;
+  color: var(--cal-sat);
 }
 
 .cal-day--wedding {
@@ -1226,7 +1311,7 @@ button {
   width: clamp(30px, 3.4vw, 40px);
   height: auto;
   fill: var(--rose);
-  filter: drop-shadow(0 4px 8px rgba(227, 138, 170, 0.28));
+  filter: drop-shadow(0 4px 8px var(--accent-shadow));
   transform: translate(-50%, -50%);
 }
 
@@ -2006,7 +2091,7 @@ button {
   overflow: hidden;
   padding-top: clamp(76px, 11vw, 116px);
   padding-bottom: clamp(60px, 8vw, 84px);
-  background: #3a2f36;
+  background: var(--dark-bg);
   color: var(--paper);
 }
 
@@ -2018,7 +2103,7 @@ button {
   width: 760px;
   height: 760px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(240, 201, 216, 0.13), transparent 68%);
+  background: radial-gradient(circle, var(--accent-shadow), transparent 68%);
   transform: translateX(-50%);
   pointer-events: none;
 }
@@ -2114,7 +2199,7 @@ button {
 .footer {
   padding: 34px 24px calc(28px + var(--safe-bottom));
   border-top: 1px solid rgba(247, 241, 230, 0.13);
-  background: #3a2f36;
+  background: var(--dark-bg);
   color: rgba(247, 241, 230, 0.55);
   font-family: var(--sans);
   font-size: 10px;
@@ -3088,5 +3173,109 @@ button {
   :root, html, body { color-scheme: light !important; background-color: var(--bg) !important; color: var(--ink) !important; filter: none !important; }
   html, body, * { filter: none !important; }
   input, textarea, select { background-color: var(--paper); color: var(--ink); }
+}
+
+/* ============================================================
+   개발자용 테마 선택 패널
+   ============================================================ */
+
+.dev-theme {
+  position: fixed;
+  top: calc(var(--safe-top) + 10px);
+  left: 12px;
+  z-index: 6001;
+  font-family: var(--sans);
+}
+
+.dev-theme__toggle {
+  display: inline-flex;
+  min-height: 30px;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 11px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 999px;
+  background: rgba(30, 30, 30, 0.55);
+  color: #fff;
+  font-family: var(--sans);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  cursor: pointer;
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+
+.dev-theme__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--gold);
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.25);
+}
+
+.dev-theme__panel {
+  width: 140px;
+  margin-top: 7px;
+  padding: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 12px;
+  background: rgba(30, 30, 30, 0.82);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+}
+
+.dev-theme__panel[hidden] {
+  display: none;
+}
+
+.dev-theme__title {
+  margin: 2px 4px 7px;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 9px;
+  letter-spacing: 0.1em;
+}
+
+.dev-theme__option {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 8px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.78);
+  font-family: var(--sans);
+  font-size: 11px;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.2s var(--ease), color 0.2s var(--ease);
+}
+
+.dev-theme__option:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+
+.dev-theme__option.is-active {
+  background: rgba(255, 255, 255, 0.16);
+  color: #fff;
+  font-weight: 700;
+}
+
+.dev-theme__swatch {
+  width: 14px;
+  height: 14px;
+  flex: none;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 50%;
+}
+
+@media print {
+  .dev-theme {
+    display: none !important;
+  }
 }
 

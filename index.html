@@ -200,6 +200,29 @@
 
   <div class="page-grain" aria-hidden="true"></div>
 
+  <!-- 개발자용 테마 선택 패널 (배포 시 제거 가능) -->
+  <div class="dev-theme" id="devTheme" aria-label="테마 선택">
+    <button class="dev-theme__toggle" id="devThemeToggle" type="button" aria-expanded="false" aria-label="테마 선택 열기">
+      <span class="dev-theme__dot"></span>
+      <span>THEME</span>
+    </button>
+    <div class="dev-theme__panel" id="devThemePanel" hidden>
+      <p class="dev-theme__title">DEV · 테마 선택</p>
+      <button class="dev-theme__option is-active" type="button" data-theme-value="blossom">
+        <span class="dev-theme__swatch" style="background:#c97b96"></span>
+        <span>Blossom</span>
+      </button>
+      <button class="dev-theme__option" type="button" data-theme-value="olive">
+        <span class="dev-theme__swatch" style="background:#7a9563"></span>
+        <span>Olive</span>
+      </button>
+      <button class="dev-theme__option" type="button" data-theme-value="sky">
+        <span class="dev-theme__swatch" style="background:#99b8cb"></span>
+        <span>Sky Blue</span>
+      </button>
+    </div>
+  </div>
+
   <!-- 배경 음악 -->
   <button id="bgmToggle" class="bgm-toggle" type="button" aria-label="배경음악 끄기" aria-pressed="true">
     <svg class="bgm-toggle__icon" aria-hidden="true"><use href="#i-vinyl"/></svg>
