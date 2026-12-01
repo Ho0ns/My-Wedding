@@ -77,6 +77,7 @@ window.WEDDING_CONFIG = {
     alt: "상훈과 가연의 결혼식 초대 이미지",
     eyebrow: "WEDDING INVITATION",
     tagline: "THE BEGINNING OF US",
+    venueDetail: "1층 파크홀",
   },
 
   invitation: {
