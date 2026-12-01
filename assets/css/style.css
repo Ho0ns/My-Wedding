@@ -1403,17 +1403,12 @@ button {
 }
 
 .map-btn__mark {
-  display: grid;
+  display: block;
   width: 23px;
   height: 23px;
   flex: none;
-  place-items: center;
   border-radius: 50%;
-  color: #fff;
-  font-family: var(--sans);
-  font-size: 10px;
-  font-weight: 700;
-  line-height: 1;
+  overflow: hidden;
 }
 
 .map-btn--naver .map-btn__mark {
