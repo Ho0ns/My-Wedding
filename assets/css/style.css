@@ -2267,7 +2267,7 @@ button {
   transform: translateY(-0.08em);
   color: var(--gold-light);
   font-family: var(--latin);
-  font-size: 0.52em;
+  font-size: clamp(25px, 5.2vw, 50px);
   font-style: italic;
   font-weight: 300;
   text-shadow: 0 2px 18px rgba(16, 19, 14, 0.18);
