@@ -920,9 +920,9 @@ button {
 .person__intro {
   margin-top: 10px;
   color: var(--ink-2);
-  font-family: "Great Vibes", "GreatVibes", cursive;
-  font-size: clamp(20px, 3.2vw, 28px);
-  line-height: 1.6;
+  font-family: "Nanum Pen Script", cursive;
+  font-size: clamp(18px, 3vw, 24px);
+  line-height: 1.8;
   white-space: pre-line;
 }
 
