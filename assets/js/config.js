@@ -23,11 +23,11 @@ window.WEDDING_CONFIG = {
       name: "Sanghoon",
       fullName: "한상훈",
       englishName: "SANGHOON",
-      phone: "010-3234-2969", // 실제 번호로 바꿔주세요.
+      phone: "010-0000-0000", // placeholder (공개용)
       parents: "한승완 · 임수현의 아들",
       photo: "assets/img/SH.jpg",
       intro: "말보다는 행동으로 마음을 전하는 사람!\n혼자서도 잘 지내는 줄 알았는데,\n 둘이 보내는 하루가 훨씬 좋더라고요.\n앞으로도 옆에서 함께 웃으며 차곡차곡 잘 살아보겠습니다.",
-      father: { name: "한승완", phone: "010-3222-2969" },
+      father: { name: "한승완", phone: "010-0000-0000" },
       mother: { name: "임수현", phone: "010-xxxx-xxxx" },
     },
     bride: {
@@ -35,7 +35,7 @@ window.WEDDING_CONFIG = {
       name: "Gayeun",
       fullName: "임가연",
       englishName: "GAYEUN",
-      phone: "010-8477-9102", // 실제 번호로 바꿔주세요.
+      phone: "010-0000-0000", // placeholder (공개용)
       parents: "임상진 · 박미희의 딸",
       photo: "assets/img/GY.jpg",
       intro: "좋아하는 것에는 진심인 사람\n함께하고 싶은 것도, 보여주고 싶은 것도 많은 저에게\n 평생을 함께할 짝꿍이 생겼어요.\n저희의 시작에 함께해 주세요!",
@@ -180,7 +180,7 @@ window.WEDDING_CONFIG = {
     title: "마음 전하실 곳",
     subtitle: "전해주시는 따뜻한 마음을 오래도록 간직하겠습니다.",
     groom: [
-      { role: "신랑", name: "한상훈", bank: "우리은행", number: "1002-047-789473" },
+      { role: "신랑", name: "한상훈", bank: "우리은행", number: "000-0000-0000-00" },
       { role: "아버지", name: "한승완", bank: "신한은행", number: "000-0000-0000-00" },
       { role: "어머니", name: "임수현", bank: "하나은행", number: "000-0000-0000-00" },
     ],
