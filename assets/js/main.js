@@ -11,6 +11,14 @@
   html.classList.remove("no-js");
   html.classList.add("has-js");
 
+  /* ---------- 우클릭 / 길게 누르기 방지 ---------- */
+  document.addEventListener("contextmenu", function (event) {
+    event.preventDefault();
+  }, true);
+  document.addEventListener("dragstart", function (event) {
+    event.preventDefault();
+  }, true);
+
   /* ---------- tiny helpers ---------- */
 
   function $(selector, root) {
