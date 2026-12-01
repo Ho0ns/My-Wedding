@@ -1933,23 +1933,23 @@ button {
 }
 
 .account-bank {
-  display: block;
-  margin-top: 2px;
-  color: var(--ink-3);
+  display: inline;
+  margin-top: 0;
+  color: var(--ink-2);
   font-family: var(--sans);
   font-size: 12px;
   line-height: 1.4;
 }
 
 .account-number {
-  display: block;
-  margin-top: 1px;
+  display: inline;
+  margin-left: 8px;
   color: var(--ink-2);
   font-family: var(--sans);
   font-size: 12px;
   font-variant-numeric: tabular-nums;
   letter-spacing: 0.015em;
-  line-height: 1.5;
+  line-height: 1.4;
   overflow-wrap: anywhere;
 }
 
