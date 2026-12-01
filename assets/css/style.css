@@ -1072,7 +1072,7 @@ button {
 
 .gallery-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: clamp(4px, 0.65vw, 8px);
 }
 
@@ -1091,16 +1091,12 @@ button {
   transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease);
 }
 
-.gallery-item:nth-child(3n) {
+.gallery-item:nth-child(2n) {
   transform: rotate(1.5deg);
 }
 
-.gallery-item:nth-child(3n + 1) {
+.gallery-item:nth-child(2n + 1) {
   transform: rotate(-2deg);
-}
-
-.gallery-item:nth-child(3n + 2) {
-  transform: rotate(2deg);
 }
 
 .gallery-item:hover {
@@ -1113,6 +1109,7 @@ button {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  image-orientation: none;
   border-radius: 2px;
   transition: transform 0.75s var(--ease), filter 0.5s var(--ease);
 }
@@ -2364,6 +2361,7 @@ button {
   max-width: min(92vw, 1000px);
   max-height: 74svh;
   object-fit: contain;
+  image-orientation: none;
   border-radius: 2px;
   box-shadow: 0 30px 80px rgba(0, 0, 0, 0.42);
 }
@@ -3224,7 +3222,7 @@ button {
   }
 
   .gallery-grid {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
   }
 
   .has-js .reveal {
