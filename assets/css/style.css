@@ -1300,14 +1300,28 @@ button {
   max-width: min(90%, 560px);
 }
 
-.chat__avatar {
+.chat__avatar-wrap {
+  display: block;
   width: 70px;
   height: 70px;
   flex: none;
+  overflow: hidden;
   border-radius: 50%;
-  object-fit: cover;
   border: 2px solid var(--paper);
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  transform: translateZ(0);
+}
+
+.chat__avatar {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  -webkit-user-select: none;
+  user-select: none;
 }
 
 .chat__content {
