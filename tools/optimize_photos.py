@@ -12,22 +12,30 @@ from pathlib import Path
 from PIL import Image
 
 GALLERY = Path("assets/img/gallery")
-MAX_LONG_EDGE = 1440
-QUALITY = 82
+FOOTER = Path("assets/img/IMGM1322.JPG")
+MAX_LONG_EDGE = 1080
+QUALITY = 75
+
+def optimize(path: Path) -> None:
+    with Image.open(path) as image:
+        image = image.convert("RGB")
+        long_edge = max(image.size)
+        if long_edge > MAX_LONG_EDGE:
+            scale = MAX_LONG_EDGE / long_edge
+            image = image.resize(
+                (round(image.width * scale), round(image.height * scale)),
+                Image.LANCZOS,
+            )
+        image.save(path, "JPEG", quality=QUALITY, optimize=True, progressive=True)
+        print(f"{path.name}: {image.size[0]}x{image.size[1]}")
+
 
 def main() -> None:
-    for path in sorted(GALLERY.glob("*.jpg")):
-        with Image.open(path) as image:
-            image = image.convert("RGB")
-            long_edge = max(image.size)
-            if long_edge > MAX_LONG_EDGE:
-                scale = MAX_LONG_EDGE / long_edge
-                image = image.resize(
-                    (round(image.width * scale), round(image.height * scale)),
-                    Image.LANCZOS,
-                )
-            image.save(path, "JPEG", quality=QUALITY, optimize=True, progressive=True)
-            print(f"{path.name}: {image.size[0]}x{image.size[1]}")
+    paths = sorted(list(GALLERY.glob("*.jpg")) + list(GALLERY.glob("*.JPG")))
+    for path in paths:
+        optimize(path)
+    if FOOTER.exists():
+        optimize(FOOTER)
 
 if __name__ == "__main__":
     main()
