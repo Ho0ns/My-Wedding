@@ -1802,7 +1802,7 @@ button {
 .accounts {
   overflow: hidden;
   border: 1px solid rgba(52, 55, 47, 0.1);
-  border-radius: 20px;
+  border-radius: 0;
   background: var(--paper);
   box-shadow: var(--shadow);
 }
@@ -2683,7 +2683,7 @@ button {
 
   .guestbook-form,
   .accounts {
-    border-radius: 16px;
+    border-radius: 0;
   }
 
   .map-chip {
