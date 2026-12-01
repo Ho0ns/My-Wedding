@@ -936,19 +936,29 @@
       var subwayRows = get("directions.subway", []);
       subway.innerHTML = "";
       if (Array.isArray(subwayRows)) {
+        var groups = [];
         subwayRows.forEach(function (item) {
+          var text = item.text || "";
+          var last = groups[groups.length - 1];
+          if (last && last.text === text) {
+            last.lines.push(item.line || "");
+            last.colors.push(item.color);
+          } else {
+            groups.push({ lines: [item.line || ""], colors: [item.color], text: text });
+          }
+        });
+        groups.forEach(function (group) {
           var row = document.createElement("div");
           row.className = "transit-row";
-
-          var badge = document.createElement("span");
-          badge.className = "line-badge";
-          badge.textContent = item.line || "";
-          if (item.color) badge.style.background = item.color;
-
+          group.lines.forEach(function (line, idx) {
+            var badge = document.createElement("span");
+            badge.className = "line-badge";
+            badge.textContent = line;
+            if (group.colors[idx]) badge.style.background = group.colors[idx];
+            row.appendChild(badge);
+          });
           var text = document.createElement("span");
-          text.textContent = item.text || "";
-
-          row.appendChild(badge);
+          text.textContent = group.text || "";
           row.appendChild(text);
           subway.appendChild(row);
         });
