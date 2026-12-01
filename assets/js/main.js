@@ -18,6 +18,11 @@
   document.addEventListener("dragstart", function (event) {
     event.preventDefault();
   }, true);
+  document.addEventListener("selectstart", function (event) {
+    var target = event.target;
+    if (target && (target.tagName === "INPUT" || target.tagName === "TEXTAREA" || target.isContentEditable)) return;
+    event.preventDefault();
+  }, true);
 
   /* ---------- tiny helpers ---------- */
 
