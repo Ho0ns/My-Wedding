@@ -51,7 +51,7 @@ window.WEDDING_CONFIG = {
     dateKorean: "2027년 5월 9일, 일요일",
     timeKorean: "오후 12시 50분",
     timeShort: "12:50",
-    venue: "Royal Park Convention",
+    venue: "로얄파크컨벤션",
     hall: "1층 파크홀",
     address: "서울특별시 용산구 이태원로 29",
     addressDetail: "1층 파크홀",
@@ -77,6 +77,7 @@ window.WEDDING_CONFIG = {
     alt: "상훈과 가연의 결혼식 초대 이미지",
     eyebrow: "WEDDING INVITATION",
     tagline: "THE BEGINNING OF US",
+    venue: "Royal Park Convention",
     venueDetail: "1F Park Hall",
   },
 
