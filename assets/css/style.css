@@ -315,6 +315,12 @@ button {
   background: var(--bg-2);
 }
 
+.section--couple-summary {
+  min-height: 200px;
+  display: flex;
+  align-items: center;
+}
+
 .container {
   width: min(calc(100% - 48px), var(--container));
   margin-inline: auto;
