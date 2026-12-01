@@ -1975,8 +1975,20 @@ button {
 }
 
 .accounts__panel {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  padding: 0 22px;
+  border-top: 1px solid transparent;
+  transition: max-height 0.8s var(--ease), opacity 0.8s var(--ease),
+    padding 0.8s var(--ease), border-top-color 0.8s var(--ease);
+}
+
+.accounts__panel.is-open {
+  max-height: 2400px;
+  opacity: 1;
   padding: 0 22px 24px;
-  border-top: 1px solid var(--line);
+  border-top-color: var(--line);
 }
 
 .accounts__notice {
@@ -2969,6 +2981,10 @@ button {
   }
 
   .accounts__panel {
+    padding: 0 18px;
+  }
+
+  .accounts__panel.is-open {
     padding: 0 18px 20px;
   }
 

@@ -1499,7 +1499,7 @@
       toggle.addEventListener("click", function () {
         var expanded = toggle.getAttribute("aria-expanded") === "true";
         toggle.setAttribute("aria-expanded", expanded ? "false" : "true");
-        panel.hidden = expanded;
+        panel.classList.toggle("is-open", !expanded);
       });
     }
 
