@@ -390,8 +390,82 @@
       formatter.formatToParts(date).forEach(function (part) { map[part.type] = part.value; });
       return Date.UTC(Number(map.year), Number(map.month) - 1, Number(map.day));
     }
-    var days = Math.floor((utcDay(new Date()) - utcDay(start)) / 86400000);
-    setText($("#togetherDays"), String(Math.max(0, days)));
+    var days = Math.max(0, Math.floor((utcDay(new Date()) - utcDay(start)) / 86400000));
+    var el = $("#togetherDays");
+    if (!el) return;
+
+    var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var text = String(days);
+
+    if (reduceMotion) {
+      setText(el, text);
+      return;
+    }
+
+    el.textContent = "";
+    el.classList.add("together__days--slots");
+    el.setAttribute("aria-label", text + "일");
+    var slots = [];
+
+    text.split("").forEach(function (ch, idx) {
+      var digit = parseInt(ch, 10);
+      var slot = document.createElement("span");
+      slot.className = "digit-slot";
+      var strip = document.createElement("span");
+      strip.className = "digit-slot__strip";
+      strip.setAttribute("aria-hidden", "true");
+      // Build reel: a few full 0-9 cycles + 0..digit for landing
+      var reel = [];
+      var cycles = 2 + idx; // stagger cycles per digit
+      for (var c = 0; c < cycles; c++) {
+        for (var n = 0; n < 10; n++) reel.push(n);
+      }
+      for (var m = 0; m <= digit; m++) reel.push(m);
+      reel.forEach(function (num) {
+        var s = document.createElement("span");
+        s.className = "digit-slot__num";
+        s.textContent = String(num);
+        strip.appendChild(s);
+      });
+      slot.appendChild(strip);
+      el.appendChild(slot);
+      slots.push({ strip: strip, targetIndex: reel.length - 1 });
+    });
+
+    function animate() {
+      var h = slots[0] && slots[0].strip.children[0] ? slots[0].strip.children[0].getBoundingClientRect().height : 0;
+      if (!h) {
+        requestAnimationFrame(animate);
+        return;
+      }
+      slots.forEach(function (item, idx) {
+        var duration = 1600 + idx * 220;
+        item.strip.style.transition = "transform " + duration + "ms cubic-bezier(0.22, 1, 0.36, 1)";
+        item.strip.style.transform = "translateY(-" + (item.targetIndex * h) + "px)";
+      });
+    }
+
+    var played = false;
+    function play() {
+      if (played) return;
+      played = true;
+      // ensure layout settled
+      requestAnimationFrame(function () { requestAnimationFrame(animate); });
+    }
+
+    if ("IntersectionObserver" in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            play();
+            io.disconnect();
+          }
+        });
+      }, { threshold: 0.3 });
+      io.observe(el);
+    } else {
+      play();
+    }
   });
 
   /* ---------- mini calendar ---------- */

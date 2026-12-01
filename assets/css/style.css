@@ -1207,6 +1207,34 @@ button {
   letter-spacing: 0.02em;
 }
 
+.together__days--slots {
+  display: inline-flex;
+  justify-content: center;
+  gap: 0.02em;
+  font-variant-numeric: tabular-nums;
+}
+
+.digit-slot {
+  display: inline-block;
+  height: 1em;
+  overflow: hidden;
+  line-height: 1;
+}
+
+.digit-slot__strip {
+  display: flex;
+  flex-direction: column;
+  will-change: transform;
+  transform: translateY(0);
+}
+
+.digit-slot__num {
+  display: block;
+  height: 1em;
+  line-height: 1;
+  text-align: center;
+}
+
 .together__unit {
   display: block;
   margin-top: 12px;
