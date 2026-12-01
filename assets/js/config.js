@@ -12,7 +12,7 @@ window.WEDDING_CONFIG = {
     // 예: "https://minjun-seoyeon.pages.dev"
     url: "https://ho0ns.github.io/My-Wedding",
     title: "상훈 ♥ 가연의 결혼식에 초대합니다",
-    description: "2027년 5월 9일 일요일 오후 12시 50분 · 로얄파크컨벤션",
+    description: "2027년 5월 9일 일요일 오후 12시 50분 · 로얄파크컨벤션 1층 파크홀",
     ogImage: "assets/img/og-cover.png",
     themeColor: "#FDF4F7",
   },
@@ -54,7 +54,7 @@ window.WEDDING_CONFIG = {
     venue: "로얄파크컨벤션",
     hall: "1층 파크홀",
     address: "서울특별시 용산구 이태원로 29",
-    addressDetail: "전쟁기념관 내",
+    addressDetail: "1층 파크홀",
     lat: 37.5369663,
     lng: 126.9754187,
     phone: "02-793-2900",
@@ -126,7 +126,7 @@ window.WEDDING_CONFIG = {
 
   calendar: {
     eventTitle: "상훈 ♥ 가연 결혼식",
-    description: "로얄파크컨벤션에서 두 사람의 결혼식이 있습니다. 함께해 주세요.",
+    description: "로얄파크컨벤션 1층 파크홀에서 두 사람의 결혼식이 있습니다. 함께해 주세요.",
     reminderMinutes: 1440,
   },
 
@@ -214,9 +214,9 @@ window.WEDDING_CONFIG = {
     // 비워두면 현재 페이지 주소를 사용합니다.
     url: "",
     message:
-      "상훈 ♥ 가연의 결혼식에 초대합니다.\n2027. 05. 09 (일) 12:50 · 로얄파크컨벤션",
+      "상훈 ♥ 가연의 결혼식에 초대합니다.\n2027. 05. 09 (일) 12:50 · 로얄파크컨벤션 1층 파크홀",
     smsMessage:
-      "상훈 ♥ 가연의 결혼식에 초대합니다.\n2027. 05. 09 (일) 12:50 · 로얄파크컨벤션\n",
+      "상훈 ♥ 가연의 결혼식에 초대합니다.\n2027. 05. 09 (일) 12:50 · 로얄파크컨벤션 1층 파크홀\n",
   },
 
   footer: {
