@@ -317,6 +317,7 @@ button {
 
 .section--couple-summary {
   min-height: 200px;
+  padding: 20px 0;
   display: flex;
   align-items: center;
 }
@@ -2716,6 +2717,12 @@ button {
 
   .section--gallery {
     padding-bottom: 62px;
+  }
+
+  .section--couple-summary {
+    min-height: 200px;
+    padding-top: 20px;
+    padding-bottom: 20px;
   }
 
   .section-head {
