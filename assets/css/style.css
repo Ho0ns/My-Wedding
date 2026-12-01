@@ -2208,47 +2208,38 @@ button {
   text-align: center;
 }
 
-.footer__photo {
+.footer {
   position: relative;
-  width: min(100%, 340px);
-  margin: 0 auto 20px;
+  padding: 56px 24px calc(30px + var(--safe-bottom));
+  border-top: 1px solid rgba(247, 241, 230, 0.13);
+  background-color: var(--dark-bg);
+  background-image: url("../img/IMGM1322.JPG");
+  background-size: cover;
+  background-position: center 35%;
+  color: rgba(247, 241, 230, 0.88);
+  font-family: var(--sans);
+  font-size: 10px;
+  line-height: 1.6;
+  text-align: center;
   overflow: hidden;
-  aspect-ratio: 3 / 4;
-  border-radius: 10px;
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
 }
 
-.footer__photo img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center 35%;
-}
-
-.footer__photo::after {
+.footer::before {
   content: "";
   position: absolute;
-  right: 0;
-  bottom: 0;
-  left: 0;
-  height: 46%;
-  background: linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.48));
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.34) 0%, rgba(0, 0, 0, 0.62) 100%);
   pointer-events: none;
 }
 
-.footer__photo-caption {
-  position: absolute;
-  right: 16px;
-  bottom: 18px;
-  left: 16px;
+.footer > * {
+  position: relative;
   z-index: 1;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 10px;
-  text-align: center;
-  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.55);
+}
+
+.footer__content {
+  max-width: 420px;
+  margin: 0 auto;
 }
 
 .footer__thank-you,
@@ -2258,14 +2249,45 @@ button {
   font-weight: 400;
   line-height: 1.1;
   text-align: center;
+  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.45);
 }
 
 .footer__thank-you {
   font-size: 50px;
+  margin-bottom: 10px;
 }
 
 .footer__names-en {
   font-size: 35px;
+  margin-bottom: 24px;
+}
+
+.footer__amp {
+  display: inline-block;
+  transform: translateY(-0.08em);
+  color: var(--gold-light);
+  font-family: var(--latin);
+  font-size: 0.52em;
+  font-style: italic;
+  font-weight: 300;
+  text-shadow: 0 2px 18px rgba(16, 19, 14, 0.18);
+}
+
+.footer__date {
+  margin-top: 7px;
+  color: rgba(247, 241, 230, 0.78);
+  font-family: var(--latin);
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  line-height: 1.5;
+}
+
+.footer__copy {
+  margin-top: 15px;
+  color: rgba(247, 241, 230, 0.5);
+  font-size: 9px;
+  letter-spacing: 0.12em;
+  line-height: 1.5;
 }
 
 .footer__date {
@@ -3190,6 +3212,7 @@ button {
 
   .footer {
     background: #fff;
+    background-image: none;
     color: #000;
   }
 
