@@ -132,7 +132,8 @@ window.WEDDING_CONFIG = {
 
   directions: {
     subway: [
-      { line: "6 · 4", color: "#8B6A4F", text: "삼각지역 12번 출구에서 도보 3분" },
+      { line: "4", color: "#6E9BB8", text: "삼각지역 12번 출구에서 도보 3분" },
+      { line: "6", color: "#8B6A4F", text: "삼각지역 12번 출구에서 도보 3분" },
       { line: "1", color: "#3D5A80", text: "남영역 1번 출구에서 도보 7분" },
     ],
     bus: [
