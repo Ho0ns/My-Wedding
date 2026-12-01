@@ -174,12 +174,12 @@ window.WEDDING_CONFIG = {
   accounts: {
     enabled: true,
     // 아래는 예시 계좌입니다. 실제 정보로 바꾸고 showSampleNotice를 false로 바꿔주세요.
-    showSampleNotice: true,
+    showSampleNotice: false,
     sampleNotice: "아래 계좌번호는 예시입니다. 실제 정보로 교체해 주세요.",
     title: "마음 전하실 곳",
     subtitle: "전해주시는 따뜻한 마음을 오래도록 간직하겠습니다.",
     groom: [
-      { role: "신랑", name: "한상훈", bank: "국민은행", number: "000-0000-0000-00" },
+      { role: "신랑", name: "한상훈", bank: "우리은행", number: "1002-047-789473" },
       { role: "아버지", name: "한승완", bank: "신한은행", number: "000-0000-0000-00" },
       { role: "어머니", name: "임수현", bank: "하나은행", number: "000-0000-0000-00" },
     ],
@@ -221,6 +221,6 @@ window.WEDDING_CONFIG = {
 
   footer: {
     text: "함께해 주셔서 감사합니다.",
-    copyright: "2027 SANGHUN & GAYEON",
+    copyright: "2027 SANGHOON & GAYEUN",
   },
 };
