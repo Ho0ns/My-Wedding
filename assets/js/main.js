@@ -1498,8 +1498,35 @@
     if (toggle && panel) {
       toggle.addEventListener("click", function () {
         var expanded = toggle.getAttribute("aria-expanded") === "true";
+        var mobile = window.innerWidth <= 720;
+        var padOpen = mobile ? "0 18px 20px" : "0 22px 24px";
+        var padClosed = mobile ? "0 18px" : "0 22px";
         toggle.setAttribute("aria-expanded", expanded ? "false" : "true");
-        panel.style.transitionDuration = expanded ? "0.8s" : "2s";
+        if (!expanded) {
+          panel.style.transition = "max-height 2s var(--ease), opacity 2s var(--ease), padding 2s var(--ease), border-top-color 2s var(--ease)";
+          panel.style.maxHeight = "0px";
+          panel.style.opacity = "0";
+          panel.style.padding = padClosed;
+          panel.style.borderTopColor = "transparent";
+          window.requestAnimationFrame(function () {
+            window.requestAnimationFrame(function () {
+              panel.style.maxHeight = panel.scrollHeight + "px";
+              panel.style.opacity = "1";
+              panel.style.padding = padOpen;
+              panel.style.borderTopColor = "var(--line)";
+            });
+          });
+        } else {
+          panel.style.transition = "max-height 0.8s var(--ease), opacity 0.8s var(--ease), padding 0.8s var(--ease), border-top-color 0.8s var(--ease)";
+          panel.style.maxHeight = panel.scrollHeight + "px";
+          panel.style.opacity = "1";
+          window.requestAnimationFrame(function () {
+            panel.style.maxHeight = "0px";
+            panel.style.opacity = "0";
+            panel.style.padding = padClosed;
+            panel.style.borderTopColor = "transparent";
+          });
+        }
         panel.classList.toggle("is-open", !expanded);
       });
     }
