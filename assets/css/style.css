@@ -1407,11 +1407,12 @@ button {
 }
 
 .location__hall {
-  margin-top: 4px;
+  margin-top: 2px;
   color: var(--gold-dark);
-  font-family: var(--sans);
-  font-size: 11px;
-  letter-spacing: 0.04em;
+  font-size: clamp(22px, 3vw, 27px);
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  line-height: 1.4;
 }
 
 .location__address {
@@ -1451,7 +1452,7 @@ button {
 .location__tel {
   margin-top: 7px;
   color: var(--ink-2);
-  font-family: var(--latin);
+  font-family: var(--sans);
   font-size: 17px;
   letter-spacing: 0.03em;
 }
@@ -2783,7 +2784,8 @@ button {
     font-size: 9px;
   }
 
-  .location__venue {
+  .location__venue,
+  .location__hall {
     font-size: 22px;
   }
 
