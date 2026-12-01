@@ -284,18 +284,16 @@
         </div>
 
         <div class="couple-summary reveal">
-          <div class="couple-summary__row">
-            <span class="couple-summary__label">신랑</span>
-            <span class="couple-summary__label">신부</span>
+          <div class="couple-summary__col">
+            <p class="couple-summary__label">신랑</p>
+            <p class="couple-summary__name" data-bind="couple.groom.fullName">한상훈</p>
+            <p class="couple-summary__parents" data-bind="couple.groom.parents">한승완 · 임수현의 아들</p>
           </div>
-          <div class="couple-summary__row">
-            <span class="couple-summary__name" data-bind="couple.groom.fullName">한상훈</span>
-            <span class="couple-summary__heart" aria-hidden="true">♥</span>
-            <span class="couple-summary__name" data-bind="couple.bride.fullName">임가연</span>
-          </div>
-          <div class="couple-summary__row">
-            <span class="couple-summary__parents" data-bind="couple.groom.parents">한승완 · 임수현의 아들</span>
-            <span class="couple-summary__parents" data-bind="couple.bride.parents">임상진 · 박미희의 딸</span>
+          <span class="couple-summary__heart" aria-hidden="true">♥</span>
+          <div class="couple-summary__col">
+            <p class="couple-summary__label">신부</p>
+            <p class="couple-summary__name" data-bind="couple.bride.fullName">임가연</p>
+            <p class="couple-summary__parents" data-bind="couple.bride.parents">임상진 · 박미희의 딸</p>
           </div>
         </div>
 

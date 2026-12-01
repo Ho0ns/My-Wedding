@@ -941,21 +941,23 @@ button {
 }
 
 .couple-summary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(16px, 4vw, 32px);
   background: var(--bg-2);
   padding: clamp(24px, 4vw, 36px) clamp(20px, 5vw, 32px);
   margin-top: clamp(32px, 5vw, 48px);
   text-align: center;
 }
 
-.couple-summary__row {
+.couple-summary__col {
+  flex: 1 1 0;
   display: flex;
+  flex-direction: column;
   align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-}
-
-.couple-summary__row + .couple-summary__row {
-  margin-top: 14px;
+  gap: 6px;
+  min-width: 0;
 }
 
 .couple-summary__label {
@@ -972,8 +974,10 @@ button {
 }
 
 .couple-summary__heart {
+  flex: 0 0 auto;
   color: var(--gold-light);
-  font-size: 14px;
+  font-size: 42px;
+  line-height: 1;
 }
 
 .couple-summary__parents {
