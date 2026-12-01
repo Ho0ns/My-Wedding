@@ -1025,6 +1025,7 @@
           });
           var text = document.createElement("span");
           text.textContent = group.text || "";
+          text.style.whiteSpace = "pre-line";
           if (gi > 0) {
             text.style.marginLeft = "30px";
           }
