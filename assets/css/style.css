@@ -310,7 +310,8 @@ button {
 
 .section--gallery,
 .section--location,
-.section--accounts {
+.section--accounts,
+.section--couple-summary {
   background: var(--bg-2);
 }
 
