@@ -502,8 +502,8 @@ kakao: {
 
 ### 글꼴이 다르게 보여요
 
-- Google Fonts(Gowun Batang, Cormorant Garamond)를 사용합니다.
-- 오프라인/차단 환경에서는 시스템 명조체로 대체됩니다.
+- 기본 폰트는 수성바탕체(jsDelivr fonts-archive), 영문/장식 폰트는 Google Fonts(Cormorant Garamond, Great Vibes, Nanum Pen Script)를 사용합니다.
+- 오프라인/차단 환경에서는 시스템 명조체/손글씨 폰트로 대체됩니다.
 - 폰트를 직접 호스팅하려면 `assets`에 woff2를 넣고 `@font-face`로 바꿀 수 있습니다.
 
 ---
