@@ -1017,7 +1017,7 @@ button {
 .person__role {
   color: var(--gold);
   font-family: var(--latin);
-  font-size: 10px;
+  font-size: 15px;
   letter-spacing: 0.3em;
   line-height: 1.4;
 }
