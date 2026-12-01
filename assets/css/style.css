@@ -2211,7 +2211,8 @@ button {
 
 .footer {
   position: relative;
-  min-height: 380px;
+  min-height: 100vh;
+  min-height: 100svh;
   padding: 56px 24px calc(30px + var(--safe-bottom));
   border-top: 1px solid rgba(247, 241, 230, 0.13);
   background-color: var(--dark-bg);
