@@ -940,6 +940,48 @@ button {
   margin-top: clamp(44px, 7vw, 64px);
 }
 
+.couple-summary {
+  background: var(--bg-2);
+  padding: clamp(24px, 4vw, 36px) clamp(20px, 5vw, 32px);
+  margin-top: clamp(32px, 5vw, 48px);
+  text-align: center;
+}
+
+.couple-summary__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.couple-summary__row + .couple-summary__row {
+  margin-top: 14px;
+}
+
+.couple-summary__label {
+  font-family: var(--sans);
+  font-size: 11px;
+  color: var(--ink-3);
+  letter-spacing: 0.1em;
+}
+
+.couple-summary__name {
+  font-family: var(--serif);
+  font-size: 20px;
+  color: var(--ink);
+}
+
+.couple-summary__heart {
+  color: var(--gold-light);
+  font-size: 14px;
+}
+
+.couple-summary__parents {
+  font-family: var(--sans);
+  font-size: 11px;
+  color: var(--ink-2);
+}
+
 .person {
   display: grid;
   grid-template-columns: auto minmax(0, 1fr);
