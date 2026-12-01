@@ -53,6 +53,76 @@
     if (el && value != null) el.textContent = value;
   }
 
+  /* Slot-machine animation for numeric text. */
+  function renderSlotNumber(el, numberStr, options) {
+    options = options || {};
+    if (!el || !numberStr) return;
+
+    var prefix = options.prefix || "";
+    var suffix = options.suffix || "";
+    var ariaLabel = options.ariaLabel || (prefix + numberStr + suffix);
+    var baseDuration = options.baseDuration || 1600;
+    var stagger = options.stagger == null ? 220 : options.stagger;
+
+    var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduceMotion) {
+      el.textContent = prefix + numberStr + suffix;
+      return;
+    }
+
+    el.textContent = "";
+    if (prefix) el.appendChild(document.createTextNode(prefix));
+    el.setAttribute("aria-label", ariaLabel);
+    el.classList.add("together__days--slots");
+
+    var slots = [];
+    numberStr.split("").forEach(function (ch, idx) {
+      var digit = parseInt(ch, 10);
+      if (isNaN(digit)) { el.appendChild(document.createTextNode(ch)); return; }
+      var slot = document.createElement("span");
+      slot.className = "digit-slot";
+      var strip = document.createElement("span");
+      strip.className = "digit-slot__strip";
+      strip.setAttribute("aria-hidden", "true");
+      var reel = [];
+      var cycles = 2 + idx;
+      for (var c = 0; c < cycles; c++) for (var n = 0; n < 10; n++) reel.push(n);
+      for (var m = 0; m <= digit; m++) reel.push(m);
+      reel.forEach(function (num) {
+        var s = document.createElement("span");
+        s.className = "digit-slot__num";
+        s.textContent = String(num);
+        strip.appendChild(s);
+      });
+      slot.appendChild(strip);
+      el.appendChild(slot);
+      slots.push({ strip: strip, targetIndex: reel.length - 1 });
+    });
+    if (suffix) el.appendChild(document.createTextNode(suffix));
+
+    function animate() {
+      var h = slots[0] && slots[0].strip.children[0] ? slots[0].strip.children[0].getBoundingClientRect().height : 0;
+      if (!h) { requestAnimationFrame(animate); return; }
+      slots.forEach(function (item, idx) {
+        var duration = baseDuration + idx * stagger;
+        item.strip.style.transition = "transform " + duration + "ms cubic-bezier(0.22, 1, 0.36, 1)";
+        item.strip.style.transform = "translateY(-" + (item.targetIndex * h) + "px)";
+      });
+    }
+
+    var played = false;
+    function play() { if (played) return; played = true; requestAnimationFrame(function () { requestAnimationFrame(animate); }); }
+
+    if ("IntersectionObserver" in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) { if (entry.isIntersecting) { play(); io.disconnect(); } });
+      }, { threshold: 0.3 });
+      io.observe(el);
+    } else {
+      play();
+    }
+  }
+
   function setHref(el, href) {
     if (el && href) el.setAttribute("href", href);
   }
@@ -373,7 +443,15 @@
 
     var label = days > 0 ? "D-" + days : days === 0 ? "D-DAY" : "D+" + Math.abs(days);
     setText($("#heroDday"), label);
-    setText($("#dayDday"), label);
+
+    var dayEl = $("#dayDday");
+    if (!dayEl) return;
+    var match = label.match(/(\d+)/);
+    if (!match) { setText(dayEl, label); return; }
+    var numberStr = match[1];
+    var prefix = label.slice(0, match.index);
+    var suffix = label.slice(match.index + numberStr.length);
+    renderSlotNumber(dayEl, numberStr, { prefix: prefix, suffix: suffix, ariaLabel: label });
   });
 
   safe("together days", function () {

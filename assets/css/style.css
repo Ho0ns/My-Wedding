@@ -1214,6 +1214,10 @@ button {
   font-variant-numeric: tabular-nums;
 }
 
+.day__dday.together__days--slots {
+  display: inline-flex;
+}
+
 .digit-slot {
   display: inline-block;
   height: 1em;
