@@ -1503,7 +1503,7 @@
         var padClosed = mobile ? "0 18px" : "0 22px";
         toggle.setAttribute("aria-expanded", expanded ? "false" : "true");
         if (!expanded) {
-          panel.style.transition = "max-height 2s var(--ease), opacity 2s var(--ease), padding 2s var(--ease), border-top-color 2s var(--ease)";
+          panel.style.transition = "max-height 1s var(--ease), opacity 1s var(--ease), padding 1s var(--ease), border-top-color 1s var(--ease)";
           panel.style.maxHeight = "0px";
           panel.style.opacity = "0";
           panel.style.padding = padClosed;
