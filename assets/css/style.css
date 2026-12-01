@@ -1277,7 +1277,7 @@ button {
 .map-wrap iframe {
   display: block;
   width: 100% !important;
-  height: clamp(280px, 42vw, 420px);
+  height: 360px;
   border: 0;
 }
 
