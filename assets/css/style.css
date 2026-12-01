@@ -1278,25 +1278,47 @@ button {
 
 .chat__msg {
   display: flex;
-  flex-direction: column;
-  max-width: min(82%, 520px);
+  flex-direction: row;
+  align-items: flex-end;
+  gap: 10px;
+  max-width: min(88%, 560px);
 }
 
 .chat__msg--groom {
   align-self: flex-start;
-  align-items: flex-start;
 }
 
 .chat__msg--bride {
   align-self: flex-end;
-  align-items: flex-end;
+  flex-direction: row-reverse;
 }
 
 .chat__msg--both {
   align-self: center;
+  flex-direction: column;
   align-items: center;
   max-width: min(90%, 560px);
 }
+
+.chat__avatar {
+  width: 70px;
+  height: 70px;
+  flex: none;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--paper);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.chat__content {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.chat__msg--groom .chat__content { align-items: flex-start; }
+.chat__msg--bride .chat__content { align-items: flex-end; }
+.chat__msg--both .chat__content { align-items: center; }
 
 .chat__name {
   margin: 0 0 6px;
@@ -1308,7 +1330,7 @@ button {
 }
 
 .chat__msg--groom .chat__name { padding-left: 4px; }
-.chat__msg--bride .chat__name { padding-right: 4px; }
+.chat__msg--bride .chat__name { padding-right: 4px; text-align: right; }
 
 .chat__bubble {
   margin: 0;
