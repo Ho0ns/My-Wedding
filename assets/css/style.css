@@ -622,6 +622,7 @@ button {
   margin: 0;
   transform: translateX(-50%);
   color: #fffdf8;
+  font-family: "GreatVibes", "Segoe Script", cursive;
   filter: drop-shadow(0 2px 14px rgba(227, 138, 170, 0.55)) drop-shadow(0 0 2px rgba(58, 47, 54, 0.45));
 }
 

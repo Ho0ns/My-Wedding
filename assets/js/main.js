@@ -947,7 +947,7 @@
             groups.push({ lines: [item.line || ""], colors: [item.color], text: text });
           }
         });
-        groups.forEach(function (group) {
+        groups.forEach(function (group, gi) {
           var row = document.createElement("div");
           row.className = "transit-row";
           group.lines.forEach(function (line, idx) {
@@ -959,6 +959,9 @@
           });
           var text = document.createElement("span");
           text.textContent = group.text || "";
+          if (gi > 0) {
+            text.style.marginLeft = "30px";
+          }
           row.appendChild(text);
           subway.appendChild(row);
         });
