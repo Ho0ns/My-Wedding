@@ -1130,7 +1130,10 @@ button {
   transition: transform 0.75s var(--ease), filter 0.5s var(--ease);
 }
 
-/* 10번 사진 회전 제거 */
+.gallery-item[data-index="9"] img {
+  transform: rotate(-90deg);
+  object-fit: contain;
+}
 
 .gallery-item::after {
   content: "";
